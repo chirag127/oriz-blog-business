@@ -1,0 +1,190 @@
+---
+title: "Building a global SaaS or micro-SaaS from India: entity, payments, Merchant of Record, GST, foreign sales tax and income tax"
+description: "A practical stack for Indian founders selling software to customers abroad: proprietorship or private limited, payment gateways versus a Merchant of Record, RBI's cross-border rules, GST zero-rating under an LUT, EU VAT and US sales tax on digital sales, income tax under the 2025 Act, a free hosting stack and when a US entity makes sense."
+slug: global-saas-from-india-payments-tax-stack
+hub: business
+category: startups
+subcategory: global-saas
+tags:
+  - saas
+  - micro-saas
+  - merchant-of-record
+  - export-of-services
+  - gst-lut
+  - eu-vat
+  - us-sales-tax
+  - side-income
+type: supporting
+tldr: "An Indian founder can sell software worldwide without a foreign company. Start as a proprietor or a private limited company, register for GST once exports and domestic sales cross ₹20 lakh, file an LUT every year so foreign invoices go out at 0%, and receive money through an authorised bank or an RBI-authorised cross-border payment aggregator. Selling to foreign consumers creates foreign tax duties too, such as EU VAT and some US state sales taxes, so many small SaaS founders use a Merchant of Record that sells to the customer, collects those taxes and pays you as one B2B export. Profit is taxed in India as business income. Set up a US entity only when investors or enterprise customers ask for one."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12896
+  - https://www.rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3961
+  - https://tutorial.gst.gov.in/userguide/refund/Furnishing_of_Letter_of_Undertaking_for_Export_of_Goods_or_Services.htm
+  - https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf
+  - https://vat-one-stop-shop.ec.europa.eu/index_en
+  - https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers
+  - https://developers.cloudflare.com/workers/platform/pricing/
+migratedFrom:
+  - content/blog/wealth-and-options-automation/part-11-active-income-freelance-saas.mdx
+---
+
+<NotAdvice />
+
+This guide sits in the startups category and links back to [Starting and running a small business in India](/blog/starting-running-small-business-india-guide/).
+
+Many Indian developers now run a small software product next to a job or a freelance practice: a browser extension with a paid tier, a reporting tool for agencies, an API sold by usage. The code is the easy part. The hard parts are getting paid from 40 countries, staying on the right side of foreign tax rules, and keeping Indian GST and income tax clean. This post lays out a stack that works at small scale and grows with you.
+
+## In short
+
+- **Entity:** start as a proprietor; move to a private limited company when you hire, raise money or sign enterprise contracts.
+- **GST:** foreign sales count toward the ₹20 lakh threshold. Once registered, file an LUT each year and invoice foreign customers at 0%.
+- **Payments:** an authorised bank or an RBI-authorised cross-border payment aggregator (PA-CB), capped at ₹25 lakh per transaction.
+- **Foreign consumer taxes:** EU VAT, UK VAT and some US state sales taxes can apply when you sell to consumers there. A **Merchant of Record** handles them for a fee.
+- **Income tax:** profit is business income in India, at slab rates for a proprietor or company rates for a company.
+- **US entity:** only when a real customer or investor needs it.
+
+## Step 1: pick the entity
+
+| Stage | Structure | Why |
+| --- | --- | --- |
+| Testing an idea, first paying users | Proprietorship | No formation cost, slab-rate tax, nothing to file with MCA |
+| Steady revenue, a co-founder joins | LLP or private limited | Limited liability, clear ownership |
+| Hiring, ESOPs, angel or VC money | Private limited | Only practical vehicle for equity and ESOPs |
+
+See [Choosing a business structure in India](/blog/choose-business-structure-india/) for the full comparison.
+
+Many founders worry that a proprietorship looks small to foreign customers. Self-serve SaaS customers rarely check. Enterprise buyers do, and they will usually ask for a company, insurance and a security questionnaire at the same time. That is the right moment to incorporate.
+
+## Step 2: decide how customers pay
+
+There are two broad models.
+
+### Model A: you are the seller
+
+You sell directly to each customer through a payment gateway that supports international cards and payouts to India. You issue the invoice, you are responsible for any foreign consumer taxes, and the gateway settles to your Indian account through an authorised channel.
+
+- **Good for:** B2B customers, where most foreign VAT and sales tax either does not apply or is handled by the customer under reverse charge.
+- **Watch for:** the ₹25 lakh per-transaction cap on PA-CB flows, gateway onboarding checks for Indian merchants, chargebacks and refund handling.
+
+### Model B: a Merchant of Record sells for you
+
+A Merchant of Record (MoR) is a reseller. The customer buys from the MoR. The MoR charges and remits VAT or sales tax in each country, handles refunds and fraud, and pays you the net amount as one cross-border supply.
+
+| Point | Model A: direct seller | Model B: Merchant of Record |
+| --- | --- | --- |
+| Who the customer buys from | You | The MoR |
+| Foreign consumer tax | Your responsibility | The MoR's responsibility |
+| Typical fee | Gateway fee only | A higher all-in fee, often around 5% plus a fixed amount per sale [GUESS: check current pricing pages] |
+| Your Indian GST position | Export of service to each customer | Export of service to one foreign MoR, if it meets the five export tests |
+| Paperwork | Many small invoices | One payout statement per period |
+
+For a solo founder selling low-price subscriptions to consumers worldwide, a MoR usually saves more in tax compliance than it costs in fees. For a B2B tool with a few large customers, direct selling is often cheaper.
+
+```mermaid
+flowchart LR
+    C["Customer abroad"] -->|Pays price + local VAT or sales tax| M["Merchant of Record"]
+    M -->|Remits VAT or sales tax| T["Foreign tax authorities"]
+    M -->|Net payout in USD, via authorised channel| B["Your Indian bank account"]
+    B --> G["GST: export invoice to MoR at 0% under LUT"]
+    B --> I["Income tax: business income in India"]
+```
+
+## Step 3: Indian GST
+
+The rules are in [Export of services from India](/blog/export-of-services-gst-lut-india/). For a SaaS founder the key points are:
+
+- Foreign receipts **count** in aggregate turnover for the ₹20 lakh registration test.
+- Once registered, file the **LUT** (Form GST RFD-11) before the first export invoice of each financial year.
+- An export must pass all **five tests** in section 2(6) of the IGST Act. Payment from a foreign MoR for software supplied to it generally fits; an Indian customer paying through a foreign platform does not make the sale an export.
+- Sales to **Indian customers** are domestic supplies at 18%, with CGST and SGST or IGST.
+- Foreign tools you pay for (hosting, email, analytics) are imports of services. As a registered business, account for **18% IGST under reverse charge** and claim it back as credit. See [GST reverse charge](/blog/gst-reverse-charge-rcm-india/).
+
+## Step 4: foreign consumer taxes
+
+If you sell directly to consumers abroad, you may owe tax there even with no office in that country.
+
+| Market | Rule in brief | Small-seller relief |
+| --- | --- | --- |
+| European Union | VAT on digital services is due in the customer's country; non-EU sellers can register once under the non-Union OSS scheme | No threshold for non-EU sellers [LIKELY] |
+| United Kingdom | VAT on digital services to UK consumers; non-UK sellers register with HMRC | No threshold for overseas sellers [LIKELY] |
+| United States | No federal sales tax; each state decides whether SaaS is taxable and sets an economic nexus threshold, commonly USD 100,000 of sales in the state | Below the state's threshold, no duty |
+| Australia, others | GST on imported digital services above a local threshold | Thresholds apply |
+
+B2B sales are usually simpler: in the EU and UK, a business customer accounts for VAT under reverse charge if you collect its VAT number. That is the main reason B2B-only SaaS founders can skip a MoR.
+
+## Step 5: getting the money home
+
+- Use an authorised dealer bank or an **RBI-authorised PA-CB**. RBI caps PA-CB transactions at **₹25 lakh** each.
+- Make sure each payout carries the right **purpose code** (for software, commonly P0802 or a code your bank recommends).
+- Keep the **FIRA** or bank advice for every payout with your export invoice.
+- Realise each invoice within the FEMA period, which RBI's 2026 regulations set at nine months for most exports [LIKELY].
+
+Full detail: [Receiving foreign client payments in India](/blog/receiving-foreign-payments-india-fema-efira-guide/).
+
+## Step 6: income tax
+
+Your SaaS profit is business income in India, wherever the customers are.
+
+- **Proprietor:** profit is added to your other income and taxed at slab rates. Presumptive tax under section 58 of the Income-tax Act 2025 is possible for small businesses, but a profitable SaaS with real costs often does better on actual books. See [Presumptive tax for freelancers and small businesses](/blog/presumptive-tax-section-58-freelancers-small-business/).
+- **Company:** 25% (turnover up to ₹400 crore) or 22% under section 200, plus surcharge and cess.
+- **Deductible costs:** hosting, tools, domain, contractor fees, a share of home internet, ads, laptop depreciation and MoR or gateway fees, with invoices.
+- **Foreign withholding:** some platforms or customers withhold tax abroad. You may get foreign tax credit in India under the treaty and the rules, with the prescribed form filed before the return.
+- **Salaried founders:** tell your employer only what your contract requires, but tell the tax department everything. Side income goes in your return, and advance tax may be due.
+
+## Step 7: a cheap, boring infrastructure stack
+
+The old version of this content recommended a free stack for micro-SaaS: static pages, an edge database and serverless functions on free tiers. That approach still works for early products, with two cautions:
+
+- Free tiers change. Read the current limits on each provider's pricing page before you build on one, and keep a plan to move.
+- Card-on-file plans can bill you when traffic spikes. Set spending caps or stay on plans that cannot charge.
+
+Keep customer data minimal. If you hold personal data of Indian users, the DPDP Rules 2025, phased in over 18 months from 14 November 2025, apply. Foreign customers bring their own privacy laws, such as the GDPR for EU users.
+
+## A worked example
+
+A Pune developer runs a reporting tool with 300 customers paying USD 15 a month, half of them consumers in the EU and US, half small agencies.
+
+| Item | Yearly figure (illustrative) |
+| --- | --- |
+| Gross sales | USD 54,000, about ₹45.9 lakh at ₹85 |
+| MoR fees at about 5% plus fixed fees | about ₹2.8 lakh |
+| VAT and sales tax collected and paid by the MoR | not the founder's cost |
+| Net payout to India | about ₹43 lakh |
+| Indian GST | 0% on the export to the MoR under LUT; registration needed because turnover is above ₹20 lakh |
+| Costs (hosting, tools, contractor) | about ₹6 lakh, with reverse charge IGST claimed back |
+| Taxable profit as a proprietor | about ₹37 lakh, at slab rates |
+
+[GUESS: fees and rates are illustrative.]
+
+## Common mistakes
+
+- Charging 18% GST to foreign customers, or not registering at all after crossing ₹20 lakh.
+- Receiving payouts in a personal account without FIRAs.
+- Ignoring EU VAT on consumer sales because "I am in India".
+- Forming a US company on day one and then filing two sets of returns for a product with ten users.
+- Building on a free tier with no exit plan.
+
+## How India compares
+
+A UK or US founder selling SaaS abroad faces the same foreign consumer tax rules, but not exchange control or a GST registration triggered by exports. India's extra steps are the LUT, FIRAs and purpose codes. Once they are routine, an Indian solo founder can serve a global market with costs far below a Western peer's.
+
+## Next steps
+
+- [Starting and running a small business in India](/blog/starting-running-small-business-india-guide/)
+- [DPIIT startup recognition and benefits](/blog/dpiit-startup-recognition-benefits-india/)
+- [Export of services from India: GST and the LUT](/blog/export-of-services-gst-lut-india/)
+
+## Sources and checks
+
+- RBI master direction on payment aggregators and RBI FAQ on the 2026 export regulations.
+- GST portal guide on furnishing the LUT.
+- Income-tax Act 2025 as amended by the Finance Act 2026.
+- European Commission OSS portal and gov.uk guidance on VAT for digital services.
+
+Last checked on 11 December 2026.

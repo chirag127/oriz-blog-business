@@ -1,0 +1,181 @@
+---
+title: "Unit economics for Indian small businesses and D2C brands: contribution margin, CAC, LTV and payback with GST and marketplace fees"
+description: "How to work out whether each sale actually makes money in India: net price after GST, contribution margin after commissions, shipping, returns and payment fees, customer acquisition cost from ads, lifetime value, payback period, a worked D2C example, a services example and the mistakes that hide losses."
+slug: unit-economics-small-business-india
+hub: business
+category: marketing
+subcategory: unit-economics
+tags:
+  - unit-economics
+  - contribution-margin
+  - cac
+  - ltv
+  - d2c
+  - pricing
+  - marketing
+type: supporting
+tldr: "Start from the price the customer pays, take out GST (it is not your money), then subtract product cost, marketplace or gateway fees, shipping both ways, packaging, the cost of returns and cash-on-delivery failures. What is left is contribution margin per order. Divide your ad and promotion spend by new customers to get customer acquisition cost (CAC). Lifetime value (LTV) is contribution per order times expected repeat orders. A healthy small business recovers CAC within the first order or two and has LTV of at least three times CAC. Most loss-making D2C brands in India fail on returns and COD, not on product cost."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: false
+sensitive: false
+sources:
+  - https://www.gst.gov.in/
+  - https://pib.gov.in/PressReleseDetailm.aspx?PRID=2114335
+  - https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf
+  - https://support.google.com/analytics/answer/10917952
+---
+
+<NotAdvice />
+
+This guide is part of the marketing category. The tax and marketplace rules behind the numbers are in [Selling on Amazon, Flipkart and Meesho](/blog/sell-on-amazon-flipkart-meesho-gst-tcs/) and the [GST guide for small businesses](/blog/gst-for-small-business-india/).
+
+Revenue growth can hide a business that loses money on every order. Unit economics is the habit of checking one sale, or one customer, at a time: what came in, what went out, and what was left. It is the most useful single spreadsheet a small business can keep, and it decides how much you can safely spend on ads.
+
+## In short
+
+- **Take GST out first.** It belongs to the government.
+- **Contribution margin** = net revenue − all variable costs of that order (product, fees, shipping, packaging, returns, payment costs).
+- **CAC** = marketing spend ÷ new customers in the same period.
+- **LTV** = contribution margin per order × expected number of orders per customer.
+- **Payback** = CAC ÷ contribution margin per order, in orders.
+- **Rule of thumb:** LTV at least 3 × CAC, and payback within one or two orders for a small brand without investor cash [GUESS: common heuristic, not a law].
+
+## Step 1: from sticker price to net revenue
+
+A customer pays ₹1,180 for a product taxed at 18%. Your net revenue is ₹1,000; the ₹180 is output GST you pay to the government (less your input credit). Under GST 2.0, from 22 September 2025, most goods sit at 5% or 18%, so check your HSN rate before you build the sheet.
+
+If you sell on a marketplace, discounts funded by you reduce the price before GST. Platform-funded discounts usually do not change your net revenue, but read your settlement report to be sure.
+
+## Step 2: the variable costs per order
+
+| Cost | Typical source of the number |
+| --- | --- |
+| Product cost (landed, including inward freight) | Purchase bills, net of input GST if registered |
+| Packaging | Box, tape, filler, labels |
+| Marketplace commission and closing fee | Marketplace rate card for your category |
+| Payment gateway fee | About 2% plus GST on prepaid card orders; UPI on BHIM and RuPay debit carries zero MDR |
+| Forward shipping | Courier or marketplace logistics rate card |
+| Return shipping and handling | Same, times your return rate |
+| Cost of returned goods you cannot resell | Damage and loss rate |
+| COD collection fee and failed COD deliveries | Courier COD charge, times the share of COD orders, plus return-to-origin cost |
+| Customer support per order | Small, but real at scale |
+
+Fees from marketplaces and gateways carry 18% GST. If you are registered and the invoice carries your GSTIN, that GST is input credit, so use the fee before GST in the sheet.
+
+## A worked D2C example
+
+A skincare brand sells a ₹1,180 (incl. 18% GST) product on its own website and on a marketplace.
+
+| Line (per order) | Own website | Marketplace |
+| --- | --- | --- |
+| Net revenue (after GST) | ₹1,000 | ₹1,000 |
+| Product cost | ₹250 | ₹250 |
+| Packaging | ₹30 | ₹30 |
+| Commission and fees | ₹0 | ₹200 |
+| Payment fee (60% prepaid at 2% on ₹1,180) | ₹14 | ₹0 (in commission) |
+| Forward shipping | ₹70 | ₹80 |
+| Returns (8% return rate × ₹150 two-way cost and handling) | ₹12 | ₹12 |
+| Failed COD (40% COD × 15% failure × ₹140) | ₹8 | ₹8 |
+| **Contribution margin** | **₹616** | **₹420** |
+| Contribution margin % | 61.6% | 42% |
+
+[GUESS: every rate here is illustrative. Replace with your own numbers.]
+
+Now add acquisition. The website runs ads: ₹1,50,000 a month brings 500 new customers, so **CAC is ₹300**. The marketplace sale needs no ads at this volume, but sponsored listings cost ₹60 per order.
+
+| Measure | Own website | Marketplace |
+| --- | --- | --- |
+| Contribution after acquisition, first order | ₹316 | ₹360 |
+| Repeat orders per customer in 12 months | 2.5 (direct relationship) | 1.2 (customer belongs to the platform) |
+| LTV (contribution × orders) | ₹1,540 | ₹504 |
+| LTV ÷ CAC | 5.1 | not comparable (per-order ads) |
+| Payback | Within the first order | Immediate |
+
+<Chart spec={{ type: "bar", title: "Contribution margin per order (₹)", unit: "₹", data: [ { label: "Own website", value: 616 }, { label: "Marketplace", value: 420 } ] }} />
+
+The lesson is not that one channel always wins. It is that the website wins only if repeat orders really happen and CAC stays near ₹300. If ad costs double, the website's first-order contribution goes negative.
+
+## A services example
+
+A two-person design studio charges ₹60,000 per brand identity project.
+
+| Line | Amount |
+| --- | --- |
+| Fee (GST charged separately to the client) | ₹60,000 |
+| Freelance illustrator | ₹12,000 |
+| Fonts, stock and tools allocated | ₹3,000 |
+| Payment and transfer costs | ₹0 (bank transfer) |
+| **Contribution per project** | **₹45,000** |
+| Founder hours | 40 |
+| **Contribution per founder hour** | **₹1,125** |
+
+Leads come from referrals and a small ad budget of ₹20,000 a month, which brings two projects. CAC is ₹10,000 per project, and payback is a fraction of one project. The studio's real constraint is founder hours, so pricing per project, not marketing, is the lever.
+
+## Mistakes that hide losses
+
+1. **Counting GST as revenue.** Inflates margin by up to 18%.
+2. **Ignoring returns and failed COD.** For fashion and electronics, returns of 20% or more are not unusual [GUESS], and each return costs shipping both ways.
+3. **Using last-click attribution only.** A customer may see an Instagram ad, search on Google, then buy. Look at blended CAC (total marketing spend ÷ total new customers) alongside channel numbers.
+4. **Forgetting payment timing.** Marketplace settlements arrive days or weeks later, and TCS and TDS are withheld. Profit with no cash is still a problem.
+5. **Treating repeat purchase as guaranteed.** Measure real cohort repeat rates every month.
+6. **Leaving out discounts and free shipping.** A "free shipping above ₹499" offer is a cost per order.
+
+## Building the sheet
+
+| Column | Formula idea |
+| --- | --- |
+| Price incl. GST | Input |
+| Net revenue | Price ÷ (1 + GST rate) |
+| Variable costs | Sum of the cost lines above |
+| Contribution | Net revenue − variable costs |
+| Contribution % | Contribution ÷ net revenue |
+| CAC | Marketing spend ÷ new customers |
+| Orders per customer (12 months) | From your order history by cohort |
+| LTV | Contribution × orders per customer |
+| LTV ÷ CAC | LTV ÷ CAC |
+| Payback in orders | CAC ÷ contribution |
+
+Update it monthly. Tag every marketing link with UTM parameters so your analytics can split traffic and sales by channel.
+
+<ToolLink app="money" tool="gst" />
+
+## Five levers that improve unit economics
+
+| Lever | Typical action | Effect |
+| --- | --- | --- |
+| Raise average order value | Bundles, "buy 2" packs, a free-shipping threshold just above the current average | Spreads shipping and packaging over more revenue |
+| Cut COD share | A small prepaid discount, UPI links at checkout | Fewer failed deliveries and return-to-origin costs |
+| Cut returns | Better size charts, real photos, clear descriptions | Saves two-way shipping and damaged stock |
+| Lower CAC | Referral codes, WhatsApp follow-ups, content and search instead of only paid ads | Cheaper new customers |
+| Raise repeat rate | Reorder reminders timed to product life, a simple loyalty offer | LTV rises without extra ad spend |
+
+Change one lever at a time and measure it for a full month, so you know which change moved the numbers.
+
+## Frequently asked questions
+
+**Should fixed costs such as rent and salaries go into contribution margin?**
+No. Contribution margin covers only costs that rise with each order. Fixed costs are paid from the total contribution, and the order count at which total contribution covers them is your break-even.
+
+**What if contribution is positive but the business still loses money?**
+Then volume is too low to cover fixed costs, or CAC is eating the contribution. Compute break-even orders: monthly fixed costs ÷ contribution after acquisition per order.
+
+## How India compares
+
+The maths is the same everywhere. What makes India different is the cost mix: cash on delivery and its failure rate, very high return rates in some categories, low average order values, and GST and TCS deductions in marketplace settlements. A US or UK D2C playbook copied as is usually underestimates returns and COD costs in India.
+
+## Next steps
+
+- [WhatsApp for small businesses](/blog/whatsapp-business-small-business-india/)
+- [Selling on Amazon, Flipkart and Meesho](/blog/sell-on-amazon-flipkart-meesho-gst-tcs/)
+- [Getting paid in India](/blog/getting-paid-invoicing-payments-india-guide/)
+
+## Sources and checks
+
+- GST portal and the 56th GST Council release for GST 2.0 rates.
+- PIB release on zero MDR for BHIM-UPI and RuPay debit.
+- Google Analytics help on UTM campaign parameters.
+
+Last checked on 11 December 2026.

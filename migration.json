@@ -76,16 +76,16 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-11-active-income-freelance-saas.mdx",
       "old_url_guess": "/blog/wealth-and-options-automation/part-11-active-income-freelance-saas/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Planned target: startups/global-saas or setup-compliance/choosing-entity (freelancing and micro-SaaS side income)."
+      "new_slug": "global-saas-from-india-payments-tax-stack",
+      "status": "merged",
+      "note": "Micro-SaaS and freelance income section rewritten into startups/global-saas with entity, Merchant of Record, GST LUT, foreign VAT and income tax; free-tier stack kept with billing cautions. Platform-specific bidding tips dropped; mentoring and email routing parts not business-hub material."
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist.mdx",
       "old_url_guess": "/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Planned target: creators/newsletters-communities (blog AdSense readiness). The SEBI and trading checklist part belongs to the invest hub."
+      "new_slug": "blog-newsletter-adsense-monetisation-india",
+      "status": "merged",
+      "note": "AdSense readiness, legal pages, ads.txt and SEBI-style disclaimer rewritten into creators/newsletters-communities with consent, YMYL, ASCI/CCPA labelling and GST/US withholding. The paper-trading launch checklist belongs to the invest hub."
     },
     {
       "old_path": "oriz-site/content/blog/ultimate-roadmap/part-03-software-and-business.mdx",
@@ -109,5 +109,5 @@
       "note": "Merged with part 5; updated outdated 15% / ₹15,000 / ₹5 lakh cap figures to PMBI's current 20% up to ₹20,000/month with the ₹5 lakh cap removed, plus the ₹2 lakh special incentive."
     }
   ],
-  "counts": { "migrated": 3, "merged": 10, "pending": 2, "total": 15 }
+  "counts": { "migrated": 3, "merged": 12, "pending": 0, "total": 15 }
 }

@@ -1,0 +1,168 @@
+---
+title: "ESOP pools and cap tables for Indian startup founders: pool size, vesting, valuation, legal steps and the tax your team will face"
+description: "A founder-side guide to ESOPs in an Indian private company: how big the pool should be, how dilution works across rounds, standard vesting and cliffs, Companies Act section 62(1)(b) and the rules, valuation and exercise price, buybacks and liquidity, and how ESOP tax hits employees under the Income-tax Act 2025."
+slug: esop-pool-cap-table-startup-founders-india
+hub: business
+category: startups
+subcategory: esop-cap-table
+tags:
+  - esop
+  - cap-table
+  - dilution
+  - vesting
+  - startup-equity
+  - section-62
+  - valuation
+type: supporting
+tldr: "Only a company can grant ESOPs, under section 62(1)(b) of the Companies Act and a scheme approved by shareholders. Most Indian startups set aside 5% to 15% of fully diluted shares, top it up before priced rounds, and use four-year vesting with a one-year cliff. The exercise price and the employee's tax are both driven by the company's fair value report, not the headline round price. Employees pay tax at slab rates on the gain at exercise, with deferral available only at startups holding the section 140 tax certificate, and capital gains on sale. Tell your team the truth about value: illiquid shares, liquidation preferences and the gap between round price and fair value."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.mca.gov.in/
+  - https://www.dpiit.gov.in/static/uploads/2026/06/481b403f55097f401d2a34d9baa4afa3.pdf
+  - https://www.incometaxindia.gov.in/income-from-business/profession-taxation-of-start-ups
+  - https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf
+  - https://wm.incometaxindia.gov.in/w/exemption-from-angel-tax-section-56-2-viib-
+---
+
+<NotAdvice />
+
+This guide sits in the startups category and links back to [Starting and running a small business in India](/blog/starting-running-small-business-india-guide/). The employee's view of an ESOP offer is covered in the careers hub.
+
+ESOPs let a startup pay part of its team in ownership. Done well, they keep early people through hard years and reward them fairly at an exit. Done badly, they create a cap table nobody understands, grants that are worth far less than people were told, and tax bills on paper gains. This post is for founders setting up a pool for the first time.
+
+## In short
+
+- **Company only.** Proprietorships, firms and LLPs cannot issue ESOPs.
+- **Pool size:** commonly 5% to 15% of fully diluted shares, sized to the next 18 to 24 months of hiring.
+- **Vesting:** four years with a one-year cliff is the default. Accelerated vesting on acquisition is negotiated.
+- **Legal steps:** board approval, a special resolution of shareholders, an ESOP scheme document, grant letters, and MCA filings.
+- **Value:** use the fair value report for the exercise price and tax, and explain the gap to the round price.
+- **Tax for employees:** slab-rate tax at exercise; deferral only for startups with the section 140 certificate.
+
+## How big should the pool be?
+
+Pool size is a hiring budget in shares. Work it out from the roles you plan to fill before the next round.
+
+| Role (example seed-stage plan) | Typical grant range, % of fully diluted [GUESS] |
+| --- | --- |
+| First senior engineer or designer | 0.5% to 1.5% |
+| Early engineers (each) | 0.1% to 0.5% |
+| First sales or growth lead | 0.3% to 1% |
+| Senior hire from a large company | 1% to 2% |
+
+[GUESS: ranges vary widely by city, sector and funding. Treat them as a starting conversation, not a market survey.]
+
+If the plan adds up to 8%, a 10% pool leaves room for one surprise hire. Investors in a priced round usually ask for the pool to be created or topped up **before** their money comes in, so the dilution falls on existing shareholders, not on them. Negotiate the size: an oversized pool is free dilution for the founders.
+
+## Dilution across rounds: a worked cap table
+
+Two founders own 50% each. They create a 10% pool, raise a seed round, then a Series A with a pool top-up.
+
+| Shareholder | At formation | After 10% pool | After seed (20% new shares) | After Series A (top-up to 12% pool, then 20% new) |
+| --- | --- | --- | --- | --- |
+| Founder A | 50.0% | 45.0% | 36.0% | about 27.4% |
+| Founder B | 50.0% | 45.0% | 36.0% | about 27.4% |
+| ESOP pool | 0% | 10.0% | 8.0% | about 9.6% |
+| Seed investor | 0% | 0% | 20.0% | about 15.6% |
+| Series A investor | 0% | 0% | 0% | 20.0% |
+
+[GUESS: simplified percentages for illustration; real rounds include convertibles, preference terms and option exercises.]
+
+<Chart spec={{ type: "bar", title: "Each founder's stake after each step (%)", unit: "%", data: [ { label: "Formation", value: 50 }, { label: "After pool", value: 45 }, { label: "After seed", value: 36 }, { label: "After Series A", value: 27.4 } ] }} />
+
+Model this in a spreadsheet before every round. Founders who do not are often surprised by how fast the pool top-up adds up.
+
+## Vesting and leaving
+
+| Term | Common choice | Why |
+| --- | --- | --- |
+| Vesting period | 4 years | Matches a realistic build period |
+| Cliff | 1 year | Nothing vests if someone leaves in the first year |
+| Frequency after the cliff | Monthly or quarterly | Smooth, fair accrual |
+| Exercise window after leaving | Varies; short windows are common in India, longer ones are more employee-friendly | Departing employees may not have cash to exercise quickly |
+| Good leaver and bad leaver | Defined in the scheme | Fraud or breach can cancel vested options |
+| Acceleration on acquisition | Single or double trigger, negotiated | Protects key people in a sale |
+
+Indian law requires a minimum period of one year between grant and vesting for unlisted companies under the share capital rules [LIKELY]. Put founders on vesting too, through a shareholders' agreement. Investors will ask, and it protects the company if a co-founder leaves early.
+
+## The legal steps
+
+```mermaid
+flowchart LR
+    A["Board approves ESOP scheme<br/>and pool size"] --> B["Special resolution of shareholders<br/>(section 62(1)(b))"]
+    B --> C["File resolution with MCA<br/>(MGT-14 where required)"]
+    C --> D["Grant letters to employees<br/>with vesting schedule"]
+    D --> E["On exercise: allot shares,<br/>file return of allotment"]
+```
+
+- The scheme must follow section 62(1)(b) of the Companies Act and the share capital rules, which cover disclosures, the minimum vesting period and who can receive ESOPs. Promoters and holders of more than 10% generally cannot get ESOPs, with relaxations for startups for a period after incorporation [LIKELY].
+- If you have foreign investors or employees abroad, FEMA rules on issue of shares and reporting also apply.
+- Keep a clean register: who got what, when, at what exercise price, and how much has vested.
+- Private companies increasingly hold shares in demat form; check whether the demat rules apply to yours.
+
+## Valuation, exercise price and the "round price" gap
+
+A merchant banker or registered valuer prepares a fair market value report for the shares. That fair value, not the price per share in the last round, drives:
+
+- the **exercise price** many companies set for options;
+- the **perquisite tax** an employee pays at exercise;
+- the **FEMA price** for any foreign shareholder.
+
+Investors pay a premium for preference rights, so the round price is often well above fair value. If your seed round priced shares at ₹400 and the valuer says ₹220, an employee with 1,000 options at a ₹10 exercise price has a taxable gain of ₹210 per share at exercise, not ₹390. Explain this gap when you grant.
+
+Since angel tax no longer applies from AY 2025-26, startups worry less about share premium in rounds. Valuation reports still matter for company law, FEMA and ESOP tax.
+
+## How your team is taxed
+
+| Event | Tax for the employee |
+| --- | --- |
+| Grant | None |
+| Vesting | None |
+| Exercise | Perquisite at slab rate on (fair value at exercise − exercise price); employer deducts TDS |
+| Sale | Capital gains on (sale price − fair value at exercise); long-term after 24 months for unlisted shares, at 12.5% |
+
+For employees of startups that hold the **section 140** certificate (formerly 80-IAC), the tax at exercise can be deferred. The DPIIT tax playbook describes the 2025 Act provisions as sections 392 and 289 with a 60-month outer limit, or earlier on sale or leaving [LIKELY]. Most recognised startups do not hold the certificate, so most employees pay at exercise.
+
+That is why many Indian startups let employees wait to exercise until an exit or a buyback, and why **cashless exercise** at a buyback is popular.
+
+## Liquidity: be honest
+
+| Route | Reality |
+| --- | --- |
+| IPO | Rare; lock-in applies after listing |
+| Acquisition | Payout follows the deal; investors' liquidation preferences come first |
+| Company buyback | Common in later-stage Indian startups; price usually near fair value; limited pool |
+| Secondary sale to an investor | Only if the shareholders' agreement allows; few buyers |
+
+A 1x liquidation preference means investors get their money back before common shareholders in a sale. In a modest sale, ESOP holders can get little. Say this out loud when you grant.
+
+## Mistakes founders make
+
+- Promising a value ("this will be worth ₹50 lakh") instead of showing a number of options and the fair value.
+- Granting ESOPs before the scheme is approved.
+- Letting the pool run out before a round, then granting outside the scheme.
+- Short exercise windows that force departing employees to forfeit.
+- No vesting for co-founders.
+
+## How India compares
+
+In the US, options are valued under a 409A report, incentive stock options can defer tax to sale, and long exercise windows are becoming common. In the UK, EMI options give strong tax relief for qualifying small companies. India's ESOPs are taxed earlier, at exercise, for most employees, which makes liquidity events and buybacks more important to employees than in the US or UK.
+
+## Next steps
+
+- [DPIIT startup recognition and benefits](/blog/dpiit-startup-recognition-benefits-india/)
+- [Choosing a business structure in India](/blog/choose-business-structure-india/)
+- [ROC compliance calendar for private companies](/blog/roc-compliance-calendar-llp-private-limited-india/)
+
+## Sources and checks
+
+- MCA portal for the Companies Act and share capital rules.
+- DPIIT tax playbook for the startup ecosystem (May 2026).
+- Income Tax Department pages on startup taxation and angel tax; Income-tax Act 2025 as amended by the Finance Act 2026.
+
+Last checked on 11 December 2026. Have a company secretary and a chartered accountant review the scheme before you adopt it.

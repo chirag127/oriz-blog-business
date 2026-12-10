@@ -1,0 +1,160 @@
+---
+title: "Monetising a blog or newsletter from India: AdSense readiness, required pages, ads.txt, disclaimers, paid subscriptions and tax"
+description: "A practical guide for Indian bloggers and newsletter writers: what Google AdSense looks for, the pages and policies you need, ads.txt, privacy and consent, YMYL topics and disclaimers including finance content, paid newsletters and memberships, affiliate disclosure, GST on foreign ad income under the LUT, US withholding and income tax."
+slug: blog-newsletter-adsense-monetisation-india
+hub: business
+category: creators
+subcategory: newsletters-communities
+tags:
+  - adsense
+  - blogging
+  - newsletter
+  - ads-txt
+  - affiliate-disclosure
+  - creator-tax
+  - ymyl
+type: supporting
+tldr: "To earn from a blog or newsletter in India, publish original, useful content, add an about page, contact page, privacy policy and clear disclaimers, publish an ads.txt file with your AdSense publisher ID, and set up consent for visitors from regions that need it. Finance, health and legal topics need extra care: named authors, sources, dates and no promises of returns; never pose as a SEBI-registered adviser. Label affiliate and sponsored content upfront under ASCI and CCPA rules. AdSense paid from abroad is an export of services, so it counts toward the ₹20 lakh GST threshold and can be invoiced at 0% under an LUT once registered. Ad and subscription income is business income for income tax."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://support.google.com/adsense/answer/48182
+  - https://support.google.com/adsense/answer/12171612
+  - https://support.google.com/adsense/answer/9724
+  - https://support.google.com/youtube/answer/10391362
+  - https://www.ascionline.in/social/wp-content/uploads/2025/04/ASCI-Influencer-Guidelines.pdf
+  - https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/pressRelease/Centre_notified_Guidelines_for_Prevention_of_Misleading_Advertisements_and_Endorsements_to_curb_misleading_advertisements_and_protect_the_consumers_,_who_may_be_exploited_or_affected_by_such_advertisements_-_08-Feb-2023_press_release.pdf
+  - https://www.sebi.gov.in/
+  - https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf
+migratedFrom:
+  - content/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist.mdx
+---
+
+<NotAdvice />
+
+This guide is part of the creators category. The tax side of creator income, including YouTube, is covered in [YouTube and creator income in India](/blog/youtube-creator-income-tax-gst-india/).
+
+Writing online is one of the cheapest businesses to start in India: a domain, a free or low-cost host, and time. Turning it into income takes more than traffic. Ad networks check your site against their policies, readers expect honest labels on paid content, and the tax department treats the income like any other business income. This post covers all three.
+
+## In short
+
+- **Content first.** Original, useful posts with a clear purpose. Thin, copied or auto-generated pages get rejected.
+- **Required pages:** about, contact, privacy policy, terms, and disclaimers that match your topics.
+- **ads.txt:** publish it at your domain root with your publisher ID.
+- **Consent:** use a certified consent tool for visitors from the EEA, UK and Switzerland; follow India's DPDP Rules as they phase in.
+- **YMYL topics:** named author, sources, last-checked date, no promised returns, no pretending to be a registered adviser.
+- **Paid content:** label sponsorships and affiliate links upfront.
+- **Tax:** AdSense is foreign income for most Indian publishers, so it counts toward the GST threshold and is business income for income tax.
+
+## What AdSense looks for
+
+Google publishes its program policies and site requirements. In practice, reviewers look for:
+
+| Area | What helps | What hurts |
+| --- | --- | --- |
+| Content | Original, substantial posts that answer a real question | Copied, spun or mass-generated text; pages with little content |
+| Navigation | Clear menus, categories, working links | Broken pages, empty categories |
+| Ownership and trust | About page, contact method, named authors | Anonymous sites on money or health topics |
+| Policy | No prohibited content (for example, dangerous products, hacked content, deceptive offers) | Restricted topics without care |
+| Traffic | Real visitors | Bought traffic, click exchanges, asking people to click ads |
+| Technical | Fast pages, mobile-friendly, no intrusive pop-ups | Pages that hide content behind ads |
+
+There is no published minimum number of posts or visitors. A smaller site with excellent content is more likely to pass than a large site of thin posts.
+
+## The pages every monetised site needs
+
+1. **About**: who writes the site, why, and their background.
+2. **Contact**: an email address or form that works.
+3. **Privacy policy**: what you collect (analytics, cookies, newsletter emails), why, who processes it (ad networks, email providers), how long you keep it, and how readers can ask for deletion.
+4. **Terms of use**: basic rules for using the site.
+5. **Disclaimers**: general information disclaimers, affiliate disclosure, and topic-specific ones for finance, health or legal content.
+6. **Editorial policy** for YMYL sites: how you research, source and update posts.
+
+Do not copy another site's policy. Generators can be a starting point, but the policy must describe what your site actually does.
+
+## ads.txt
+
+ads.txt lists the companies allowed to sell ad space on your site. Create a plain-text file at `https://yourdomain/ads.txt` with a line in this format:
+
+```text
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+```
+
+Replace the zeros with your own publisher ID from your AdSense account. Missing or wrong ads.txt can reduce earnings because buyers avoid unverified inventory.
+
+## Consent and privacy
+
+- **EEA, UK and Switzerland visitors:** Google requires publishers using its ad products to use a Google-certified consent management platform for these visitors.
+- **India:** the DPDP Rules 2025 were notified on 14 November 2025 and phase in over 18 months. Newsletter emails and analytics identifiers are personal data. Give a clear notice, get consent where needed, and let people withdraw it easily.
+- **Newsletters:** double opt-in, an unsubscribe link in every email, and no buying email lists.
+
+## YMYL topics: money, health and law
+
+Google treats content that can affect a person's health, finances or safety as "your money or your life". The old version of this content was written for a trading blog and recommended a SEBI disclaimer. The broader rules for any money, health or legal site:
+
+- Use a **named author** with relevant experience, and say what they are not (for example, "not a SEBI-registered investment adviser").
+- **Cite primary sources** (regulators, laws, official data) and show a **last-checked date**.
+- **Do not give personal recommendations** on securities, such as "buy this stock now", or promise returns. Giving investment advice or research for a fee needs SEBI registration. SEBI has also tightened rules on registered intermediaries associating with unregistered finfluencers [LIKELY: check SEBI's current circulars].
+- **Health content** should not diagnose or prescribe. Tell readers to see a doctor.
+- Some ad networks restrict ads on sensitive pages. Some publishers turn ads off on those pages to protect their account.
+
+## Labelling paid content
+
+| Rule | What it requires |
+| --- | --- |
+| ASCI influencer guidelines | Clear, upfront labels such as "Ad", "Sponsored", "Collaboration", "Partnership" or "Free gift" when there is a material connection with a brand |
+| CCPA guidelines on misleading advertisements and endorsements (June 2022), with the endorsement know-hows | Disclosures must be prominent and in the same language as the content; penalties under the Consumer Protection Act can reach ₹10 lakh, and ₹50 lakh for repeat violations |
+| Affiliate links | Say near the link, not only in the footer, that you may earn a commission |
+| AI-generated media | The February 2026 IT Rules amendment requires labelling of synthetic content on platforms [LIKELY: duties fall mainly on platforms; label your own AI images anyway] |
+
+## Other income streams
+
+| Stream | How it works | Notes |
+| --- | --- | --- |
+| Display ads (AdSense and others) | Paid per impression or click | Earnings vary hugely by topic and reader country |
+| Affiliate links | Commission on sales | Disclose clearly; check each programme's rules |
+| Sponsored posts | Brand pays for a post | Label as sponsored; keep editorial control |
+| Paid newsletter or membership | Monthly or yearly subscriptions | Platform or own payment stack; GST rules apply |
+| Digital products | E-books, templates, courses | Delivered online; GST and possibly foreign VAT |
+| Consulting from your audience | Paid calls or projects | Professional income |
+
+## Tax for Indian bloggers and newsletter writers
+
+- **Income tax:** ad, affiliate, sponsorship and subscription income is business or professional income. Deduct real costs (hosting, tools, equipment depreciation, contractor writers) with invoices, or consider presumptive tax under section 58 of the Income-tax Act 2025 where it fits. See [Presumptive tax for freelancers and small businesses](/blog/presumptive-tax-section-58-freelancers-small-business/).
+- **US withholding:** for YouTube, Google withholds US tax on earnings from US viewers; submitting tax information and claiming the treaty rate reduces it. AdSense for websites has its own tax information requirements; check your account's payments settings.
+- **GST:** AdSense paid by Google's foreign entity for ads shown on your site is generally treated as an export of services, so it counts toward the ₹20 lakh registration threshold. Once registered, file an LUT and invoice at 0%. Indian sponsors are domestic supplies at 18%. See [Export of services from India](/blog/export-of-services-gst-lut-india/).
+- **Records:** keep payment statements, FIRAs and sponsor invoices for each year.
+
+## A launch checklist
+
+1. Publish at least a solid core of original posts in one clear topic.
+2. Add about, contact, privacy, terms and disclaimer pages.
+3. Set up analytics and a consent tool.
+4. Apply to AdSense; once approved, publish ads.txt.
+5. Label every sponsored post and affiliate link.
+6. Open a separate bank account for site income.
+7. Track income monthly against the GST threshold.
+8. Review YMYL posts each quarter and update the last-checked dates.
+
+## How India compares
+
+The requirements of ad networks are global. What differs is the tax and disclosure layer: in the US, the FTC requires clear endorsement disclosures, and US publishers receive 1099 forms instead of GST rules. In India, foreign ad income can trigger GST registration, and the ASCI and CCPA rules set specific labelling standards.
+
+## Next steps
+
+- [YouTube and creator income in India](/blog/youtube-creator-income-tax-gst-india/)
+- [Export of services from India: GST and the LUT](/blog/export-of-services-gst-lut-india/)
+- [Unit economics for small businesses](/blog/unit-economics-small-business-india/)
+
+## Sources and checks
+
+- Google AdSense help pages on program policies, ads.txt and consent requirements.
+- YouTube help page on US tax requirements.
+- ASCI influencer guidelines and the CCPA press release on endorsement guidelines.
+- SEBI website for adviser registration; PIB document on the DPDP Rules 2025.
+
+Last checked on 11 December 2026.
