@@ -1,0 +1,158 @@
+---
+title: "GST returns in India: GSTR-1, GSTR-3B, QRMP, IMS and the three-year filing bar"
+description: "A practical monthly and quarterly filing workflow for Indian small businesses: GSTR-1 and GSTR-3B due dates, choosing QRMP vs monthly filing, using the Invoice Management System (IMS), avoiding DRC-01B/DRC-01C notices, and the three-year return time bar."
+slug: gst-returns-gstr1-gstr3b-qrmp-ims-guide-india
+hub: business
+category: gst
+subcategory: returns
+tags:
+  - gst-returns
+  - gstr-1
+  - gstr-3b
+  - qrmp
+  - ims
+  - late-fees
+  - gst-compliance
+type: supporting
+tldr: "Every regular GST taxpayer files GSTR-1 (sales details) and GSTR-3B (tax summary and payment) — even for months with zero sales. Businesses up to Rs 5 crore turnover can use the QRMP scheme to file quarterly while paying monthly via PMT-06. Since October 2024, check the Invoice Management System (IMS) before GSTR-2B generates on the 14th so you only claim valid ITC. From 1 December 2025, returns older than three years are permanently blocked from filing on the portal."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.gst.gov.in/
+  - https://gstcouncil.gov.in/sites/default/files/2025-11/october_issue.pdf
+  - https://gstcouncil.gov.in/node/5835
+  - https://cbic-gst.gov.in/
+---
+
+<NotAdvice />
+
+This guide is part of our main [GST guide for Indian small businesses](/blog/gst-for-small-business-india/).
+
+Most GST penalties on small businesses have nothing to do with complex tax disputes. They happen because someone missed a nil return, filed GSTR-1 without reconciling against GSTR-3B, or ignored a mismatch email until their GSTIN was suspended. A simple monthly routine eliminates almost all of that risk.
+
+## In short
+
+- **No sales does not mean no filing.** File nil GSTR-1 and nil GSTR-3B on time (even via SMS) to avoid Rs 20/day late fees and GSTIN cancellation.
+- **Monthly vs QRMP:** Above Rs 5 crore turnover, monthly filing is mandatory. Up to Rs 5 crore, QRMP cuts returns from 24 to 8 per year, though B2B buyers may still ask you to upload invoices monthly using IFF.
+- **Check IMS between the 11th and 14th:** Accept valid supplier bills, reject wrong ones, or mark disputed bills Pending before GSTR-2B locks on the 14th.
+- **File GSTR-1 before GSTR-3B:** Sequential filing is enforced on the portal; you cannot file GSTR-3B if the prior period's GSTR-1 is pending.
+- **Three-year hard stop:** From **1 December 2025**, any GST return past three years from its original due date is locked permanently.
+
+## The monthly compliance workflow
+
+```mermaid
+flowchart LR
+    D1["1st–10th:<br/>Close sales & purchase books"] --> D2["By 11th:<br/>File GSTR-1<br/>(or IFF by 13th under QRMP)"]
+    D2 --> D3["12th–14th:<br/>Review IMS inbox;<br/>download GSTR-2B on 14th"]
+    D3 --> D4["15th–19th:<br/>Reconcile ITC & RCM;<br/>deposit cash challan PMT-06"]
+    D4 --> D5["By 20th:<br/>File GSTR-3B<br/>(22nd/24th quarterly in QRMP)"]
+```
+
+### Exact due dates for regular taxpayers
+
+| Return | Monthly filer | QRMP (quarterly) filer | Notes |
+| --- | --- | --- | --- |
+| **GSTR-1** | 11th of next month | 13th of month after quarter | Outward B2B, B2C, export, credit/debit notes, HSN summary |
+| **IFF** (optional B2B upload) | N/A | 13th of Month 1 & Month 2 | Capped at Rs 50 lakh B2B value per month |
+| **GSTR-2B** (auto-generated) | 14th of next month | 14th of month after quarter | Static ITC statement based on IMS actions |
+| **PMT-06** (monthly tax) | N/A | 25th of Month 1 & Month 2 | Fixed Sum (35% of prior quarter cash tax) or Self-Assessment |
+| **GSTR-3B** | 20th of next month | 22nd (southern/western states) or 24th (northern/eastern states) of month after quarter | Summary return + final ITC/cash offset |
+| **GSTR-9** (annual return) | 31 December of next FY | 31 December of next FY | Optional if turnover up to Rs 2 crore (check annual CBIC notification) |
+| **GSTR-9C** (reconciliation) | 31 December of next FY | 31 December of next FY | Self-certified reconciliation mandatory above Rs 5 crore |
+
+## Monthly vs QRMP: which should a small business pick?
+
+Under Rs 5 crore turnover, you can switch between Monthly and QRMP on the portal before the start of a quarter.
+
+| Factor | Monthly filing | QRMP (Quarterly) |
+| --- | --- | --- |
+| Filings per year | 24 (12 GSTR-1 + 12 GSTR-3B) | 8 returns + up to 8 PMT-06 payments |
+| B2B client happiness | High — clients see ITC every month automatically | Medium — requires uploading IFF by the 13th if B2B clients want monthly ITC |
+| Exporter ITC refunds | Faster — monthly refund claims possible | Slower — must wait for quarterly GSTR-3B |
+| Best suited for | B2B agencies, fast-growing D2C brands, exporters | Small local B2C shops, low-volume consultants, seasonal traders |
+
+## Using the Invoice Management System (IMS)
+
+Introduced from the **October 2024** tax period, IMS displays every invoice, debit note and credit note your suppliers save or file in their GSTR-1/IFF. For each line, you have three choices:
+
+1. **Accept:** Invoice enters your GSTR-2B as eligible ITC. (Leaving an invoice untouched = deemed accepted when GSTR-2B generates.)
+2. **Reject:** Invoice is excluded from your GSTR-2B. Use this for bogus invoices, wrong GSTINs, or goods never received.
+3. **Pending:** Keeps the invoice on hold for a future tax period — useful when the invoice is dated 30 March, but the truck arrives on 2 April (you cannot claim ITC until goods are physically received).
+
+**Important exception:** You cannot keep a supplier's **credit note** pending to delay ITC reversal; a credit note must be accepted or rejected so both ledgers stay aligned.
+
+## Amending mistakes without triggering notices
+
+Once filed, a GSTR-1 or GSTR-3B cannot be "revised" for that month. Instead:
+
+- **Wrong invoice amount, GSTIN or date in GSTR-1:** Fix it in **Table 9A (Amended B2B Invoices)** of the next month's GSTR-1, or use **GSTR-1A** (the optional amendment window available *before* filing GSTR-3B for the same period so auto-populated 3B liability is corrected immediately).
+- **Short-paid tax in GSTR-3B:** Pay the balance in the next month's GSTR-3B (with 18% annual interest for the delay) or through **Form DRC-03**.
+- **Deadline for FY amendments:** Any invoice omission, credit note or amendment for a financial year must be reported by the return filed up to **30 November** of the following financial year.
+
+## A worked quarter for a QRMP filer
+
+Take a design studio in Pune with ₹1.2 crore turnover that opted into QRMP for October to December. Its numbers:
+
+| Month | Output GST | ITC in GSTR-2B | Net tax | What it files or pays |
+| --- | --- | --- | --- | --- |
+| October | ₹1,80,000 | ₹60,000 | ₹1,20,000 | IFF by 13 November (its B2B clients want credit), PMT-06 by 25 November |
+| November | ₹1,50,000 | ₹40,000 | ₹1,10,000 | IFF by 13 December, PMT-06 by 25 December |
+| December | ₹2,10,000 | ₹70,000 | ₹1,40,000 | GSTR-1 for the quarter by 13 January, GSTR-3B by 22 January |
+
+Under the self-assessment method, the studio pays its real net tax each month through PMT-06: ₹1,20,000 and ₹1,10,000. In GSTR-3B for the quarter, the portal adds the October and November deposits to the cash ledger, and the studio pays only the December balance plus any shortfall. If it had used the fixed-sum method instead, the portal would have pre-filled 35% of the last quarter's cash tax each month. That is simpler, but it can leave a large lump due in January if the business is growing.
+
+Two rules make QRMP safe:
+
+- **Pay something in months 1 and 2 if you owe tax.** Interest at 18% runs from the 25th of each month on any shortfall in the self-assessment method.
+- **Do not skip IFF if your clients are monthly filers.** A client that cannot see your invoice in its GSTR-2B for two months will often hold back the GST part of your payment.
+
+## Nil returns by SMS
+
+If a GSTIN had no sales, no purchases and no tax due, the return is still due. You can file a nil GSTR-1 or a nil GSTR-3B by SMS from the mobile number registered on the portal, which takes under a minute. The format is published on the GST portal. A nil filer who forgets for six months risks a cancellation notice (Form REG-17) for non-filing, and late fees still apply.
+
+## Automated mismatch notices: DRC-01B and DRC-01C
+
+Two automated portal intimations block your next GSTR-1 if ignored for more than **7 days**:
+
+| Notice | Trigger | How to clear it |
+| --- | --- | --- |
+| **Form DRC-01B** | Tax reported in GSTR-1 exceeds tax paid in GSTR-3B beyond the prescribed tolerance | Pay the difference via DRC-03 or file a valid reason in Part B (for example, a typo corrected in the next GSTR-1) |
+| **Form DRC-01C** | ITC claimed in GSTR-3B exceeds ITC available in GSTR-2B beyond the prescribed tolerance | Reverse excess ITC via DRC-03 or file Part B explanation (such as IGST on imports or valid transitional adjustment) |
+
+## Late fees and the three-year filing bar
+
+| Return type | Daily late fee | Maximum cap per return |
+| --- | --- | --- |
+| Nil GSTR-1 or Nil GSTR-3B | Rs 20/day (Rs 10 CGST + Rs 10 SGST) | Rs 500 |
+| Non-nil return (turnover up to Rs 1.5 crore) | Rs 50/day | Rs 2,000 |
+| Non-nil return (turnover Rs 1.5 crore to Rs 5 crore) | Rs 50/day | Rs 5,000 |
+| Non-nil return (turnover above Rs 5 crore) | Rs 50/day | Rs 10,000 |
+
+In addition, **18% annual interest** applies on late *net cash* tax paid in GSTR-3B. And the **three-year statutory bar** (sections 37(5) and 39(11), added by the Finance Act 2023) now has teeth: GSTN applied it from the July 2025 tax period, and the GST Council newsletter says the portal began blocking returns due three or more years earlier from **1 December 2025**. Once blocked, the return cannot be filed at all, while the tax on it can still be demanded. If you shut down a side business, apply for **GST cancellation (Form REG-16)** and file your final return (**GSTR-10**) within three months so late fees and suspension orders never follow you.
+
+<Callout type="info" title="Global comparison: quarterly VAT vs monthly Indian GST">
+
+Small businesses in the UK under Making Tax Digital normally file four VAT returns a year with no invoice-level portal matching. Indian businesses under Rs 5 crore can come close by opting into QRMP, but even QRMP requires invoice-level GSTR-1 uploads every quarter. Keeping clean billing software from day one turns a 4-hour spreadsheet scramble into a 15-minute JSON upload.
+
+</Callout>
+
+<ToolLink app="money" tool="gst" />
+
+## Next steps
+
+- Main pillar: [GST for Indian small businesses: the complete 2026 guide](/blog/gst-for-small-business-india/)
+- Protect your credits: [GST Input Tax Credit: GSTR-2B matching, blocked credits and the 180-day rule](/blog/gst-input-tax-credit-rules-india/)
+- Simplify below Rs 1.5 crore: [GST Composition Scheme in India](/blog/gst-composition-scheme-india/)
+- Crossing Rs 5 crore? Read [GST e-invoicing and e-way bill rules in India](/blog/e-invoice-e-way-bill-rules-india/)
+
+## Sources and checks
+
+- GST Council Secretariat October 2025 newsletter (three-year filing bar effective 1 December 2025; GSTR-2B ITC auto-population).
+- 55th GST Council release (Invoice Management System from October 2024).
+- CBIC CGST Rules and gst.gov.in return calendar and late-fee notifications.
+
+Last checked on 11 December 2026.
