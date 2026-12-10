@@ -90,9 +90,9 @@
     {
       "old_path": "oriz-site/content/blog/ultimate-roadmap/part-03-software-and-business.mdx",
       "old_url_guess": "/blog/ultimate-roadmap/part-03-software-and-business/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Only section 2 (entrepreneurship roadmap, business model matrix) belongs here; planned target startups/incorporation-founders. Section 1 belongs to careers or tech."
+      "new_slug": "starting-running-small-business-india-guide",
+      "status": "merged",
+      "note": "Section 2 (business model matrix, services-to-product path) rewritten as Part 1 of the setup-compliance pillar, with cash and time columns and no wealth claims. Section 1 (SDE roadmap) belongs to careers or tech."
     },
     {
       "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-5-opening-store.mdx",
@@ -109,5 +109,5 @@
       "note": "Planned target: merge with part 5 into one loans-schemes post on Kendra margins and incentives."
     }
   ],
-  "counts": { "migrated": 3, "merged": 7, "pending": 5, "total": 15 }
+  "counts": { "migrated": 3, "merged": 8, "pending": 4, "total": 15 }
 }
