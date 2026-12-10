@@ -11,6 +11,7 @@ The business hub of the oriz.in blog, served at `oriz.in/blog/business/`.
 Posts keep flat URLs at `/blog/<slug>/`.
 
 - [Decisions](decisions.md): layout, frontmatter, YMYL rules, migration scope and sources.
+- [Architecture](architecture.md): site build, routes, MDX plugins, shell, ads, hosting and CI.
 
 ## Where things live
 
