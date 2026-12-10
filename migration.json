@@ -97,17 +97,17 @@
     {
       "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-5-opening-store.mdx",
       "old_url_guess": "/blog/jan-aushadhi-encyclopedia/part-5-opening-store/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Planned target: loans-schemes (opening a Jan Aushadhi Kendra as a small business). Fees and rules need a fresh check on janaushadhi.gov.in. Other parts of the series belong to the health hub."
+      "new_slug": "jan-aushadhi-kendra-open-incentives-margins-india",
+      "status": "merged",
+      "note": "Rewritten and merged with part 6 into loans-schemes/state-msme-schemes; verified ₹5,000 fee, 20% margin and pharmacist/drug-licence workflow on janaushadhi.gov.in."
     },
     {
       "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-6-incentives.mdx",
       "old_url_guess": "/blog/jan-aushadhi-encyclopedia/part-6-incentives/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Planned target: merge with part 5 into one loans-schemes post on Kendra margins and incentives."
+      "new_slug": "jan-aushadhi-kendra-open-incentives-margins-india",
+      "status": "merged",
+      "note": "Merged with part 5; updated outdated 15% / ₹15,000 / ₹5 lakh cap figures to PMBI's current 20% up to ₹20,000/month with the ₹5 lakh cap removed, plus the ₹2 lakh special incentive."
     }
   ],
-  "counts": { "migrated": 3, "merged": 8, "pending": 4, "total": 15 }
+  "counts": { "migrated": 3, "merged": 10, "pending": 2, "total": 15 }
 }
