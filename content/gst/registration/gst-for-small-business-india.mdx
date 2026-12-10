@@ -1,0 +1,493 @@
+---
+title: "GST for small businesses and sellers in India: the complete guide"
+description: "When GST registration is compulsory, how to register, which rates and invoices apply after GST 2.0, how returns, input tax credit, reverse charge and e-invoicing work, and how India compares with VAT systems abroad."
+slug: gst-for-small-business-india
+hub: business
+category: gst
+subcategory: registration
+tags:
+  - gst
+  - gst-registration
+  - input-tax-credit
+  - gst-returns
+  - composition-scheme
+  - e-invoice
+  - small-business
+type: pillar
+tldr: "Register for GST when your all-India turnover crosses ₹40 lakh (goods only) or ₹20 lakh (services or mixed), with lower limits in some states. Some sellers must register at any turnover, such as inter-state goods sellers, casual traders and anyone liable under reverse charge. Small marketplace sellers of goods within one state can now use an enrolment number instead. After registering, issue proper tax invoices, file GSTR-1 and GSTR-3B (monthly or quarterly under QRMP), claim input tax credit only when the supplier's invoice shows in GSTR-2B, and file on time: from the July 2025 tax period, returns more than three years late can no longer be filed."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf
+  - https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf
+  - https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-65-central-tax-english.pdf
+  - https://www.gstcouncil.gov.in/sites/default/files/2024-09/central-tax-15-2024-11072024.pdf
+  - https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf
+  - https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/composition-levy-scheme.pdf
+  - https://dcmsme.gov.in/Quarterly-return-monthly-payment-scheme.pdf
+  - https://einvoice6.gst.gov.in/content/revised-time-limit-for-e-invoice-reporting-for-businesses-with-aato-of-%E2%82%B910-crores-above/
+  - https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html
+  - https://tutorial.gst.gov.in/userguide/refund/Furnishing_of_Letter_of_Undertaking_for_Export_of_Goods_or_Services.htm
+  - https://www.gov.uk/how-vat-works/vat-thresholds
+  - https://www.gst.gov.in/
+---
+
+<NotAdvice />
+
+GST is the first serious compliance question most Indian small businesses meet. It decides how you price, how you invoice, which customers will buy from you, and how much paperwork you carry every month. The rules are not hard once you see their shape, but the headline numbers hide many exceptions. A ₹3 lakh marketplace seller may need registration while a ₹15 lakh consultant may not.
+
+This guide walks the whole path in order: whether you must register, how to register, what to charge, how to invoice, which returns to file, how input tax credit works, and what happens when something goes wrong. Each section ends with the practical point. Where a topic needs more room, the guide links to a focused post.
+
+It is written for proprietors, freelancers, small traders, marketplace and D2C sellers, early startups and creators. It assumes no accounting background. It uses the law as it stands on the last-checked date above. GST changes often through GST Council meetings and CBIC notifications, so treat every number here as a starting point and confirm it on [gst.gov.in](https://www.gst.gov.in/) before you act.
+
+## 1. How GST works in one page
+
+GST is a tax on each sale of goods or services. Every registered business in the chain collects tax on what it sells and subtracts the tax it already paid on what it bought. The subtraction is called input tax credit (ITC). In the end, only the value added at each step is taxed, and the full tax lands on the final consumer.
+
+```mermaid
+flowchart LR
+  A["Supplier sells cloth<br/>₹1,000 + ₹50 GST"] --> B["Tailor sells shirt<br/>₹2,000 + ₹100 GST"]
+  B --> C["Consumer pays<br/>₹2,100"]
+  B -. "Pays ₹100 minus ₹50 credit<br/>= ₹50 to government" .-> G["Government"]
+  A -. "Pays ₹50" .-> G
+```
+
+In the example, the government receives ₹50 from the cloth supplier and ₹50 from the tailor. That is ₹100 in total, which is exactly 5% of the final price. The tailor did not bear tax on the cloth because she claimed it back as credit.
+
+Three types of GST appear on invoices:
+
+| Type | When it applies | Who gets it |
+| --- | --- | --- |
+| CGST + SGST (or UTGST) | Seller and place of supply in the same state | Split equally between the Centre and the state |
+| IGST | Seller and place of supply in different states, imports and exports | The Centre, which settles with the destination state |
+| Compensation cess | Only a few items, being phased out | The Centre |
+
+The **place of supply** decides which type applies. For goods it is usually where the goods are delivered. For services it is usually the location of a registered recipient, or the recipient's address on record for an unregistered one, with special rules for things such as events, property and transport.
+
+The practical point: GST is designed to be neutral for registered businesses and a real cost for unregistered ones. If you stay unregistered, the GST you pay on purchases is simply part of your cost. If you register, it becomes recoverable, but you also start charging tax and filing returns.
+
+## 2. Who must register: the thresholds
+
+Registration is compulsory once your **aggregate turnover** in a financial year crosses the threshold for your type of supply.
+
+| Your supplies | Threshold in most states | Threshold in special category states |
+| --- | --- | --- |
+| Only goods (and the state has opted for the higher limit) | ₹40 lakh | ₹20 lakh in the listed states |
+| Services, or a mix of goods and services | ₹20 lakh | ₹10 lakh in Manipur, Mizoram, Nagaland and Tripura |
+
+<Chart spec={{ type: "bar", title: "GST registration thresholds in India (₹ lakh)", unit: "₹ lakh", data: [ { label: "Goods only, most states", value: 40 }, { label: "Services or mixed", value: 20 }, { label: "Goods only, listed states", value: 20 }, { label: "Services, four NE states", value: 10 } ] }} />
+
+The goods limit of ₹40 lakh applies only to businesses that supply goods exclusively. If you sell even a small amount of services, the ₹20 lakh limit applies to the whole turnover. Some states have kept the lower goods limit, so check your state's position on the registration flyer in the sources.
+
+### What "aggregate turnover" counts
+
+Aggregate turnover is the value of all your supplies across India under one PAN. It includes:
+
+- taxable supplies, at their value before GST;
+- exempt supplies (for example, some educational or healthcare services);
+- exports of goods and services, even though they are zero-rated;
+- inter-state supplies between your own branches that have the same PAN.
+
+It excludes the GST itself, the value of inward supplies on which you pay tax under reverse charge, and non-GST supplies such as alcohol for human consumption.
+
+Three common mistakes follow from this definition:
+
+1. **Exports count.** A freelancer earning ₹22 lakh from foreign clients has crossed the ₹20 lakh services limit, even though no GST is charged on those invoices.
+2. **All your businesses count together.** A proprietor with a shop in one state and consulting work in another adds both under the same PAN.
+3. **Interest and salary do not count.** Bank interest and your salary from a job are not "supplies" in your business, so they are outside aggregate turnover. Rent from commercial property you let out, however, is a supply.
+
+The year is the financial year from April to March. If you cross the limit, you must apply within **30 days** of the date you became liable. The clock does not roll over 12 months. It resets each April.
+
+## 3. When you must register at any turnover
+
+Section 24 of the CGST Act lists cases where the threshold does not protect you. The ones that matter most for small businesses are:
+
+| Case | What it means in practice |
+| --- | --- |
+| Inter-state supply of **goods** | Selling goods to a buyer in another state needs registration from the first sale. Inter-state supply of **services** is exempted from this rule up to the normal threshold by notification. |
+| Casual taxable person | Selling at a fair, exhibition or pop-up in a state where you have no fixed place of business. Registration is for up to 90 days and needs an advance deposit of the estimated tax. |
+| Tax payable under reverse charge | If you receive services where you, the buyer, must pay GST (see section 10), you need registration. |
+| Supplying goods through an e-commerce operator that collects TCS | Marketplace goods sellers, with the relief described below. |
+| Non-resident taxable person, input service distributor, TDS or TCS deductor | Rare for very small businesses. |
+
+### The e-commerce relief for small goods sellers
+
+For years, anyone selling goods on Amazon, Flipkart, Meesho or similar platforms had to register from the first rupee. Notification 34/2023-Central Tax, dated 31 July 2023, changed that for the smallest sellers. An unregistered person may sell goods through an e-commerce operator without GST registration if all of these hold:
+
+- the person makes **no inter-state supplies** of goods;
+- the person sells through e-commerce operators in **one state or union territory only**;
+- the person has a **PAN** and declares the PAN, the place of business and the state on the GST portal;
+- the portal issues an **enrolment number**, and no sale is made before that number is granted.
+
+The turnover must still stay under the normal threshold. The moment you want to ship to a buyer in another state, or you cross the threshold, you need full registration. Most large marketplaces ship across India by default, so many sellers still register. The selling-online guide covers this in detail.
+
+Service providers who sell through e-commerce operators have had a similar relief since 2017 under Notification 65/2017-Central Tax. They need registration only above the ₹20 lakh threshold. For certain services, such as cab rides and restaurant delivery, the operator itself pays the GST under section 9(5), and the individual driver or restaurant does not charge it on those sales.
+
+The practical point: check your sales channel before you check your turnover. Channel and geography decide more registration questions than size does.
+
+## 4. Should you register voluntarily?
+
+Below the threshold, you can still register. Whether you should depends on three things: who your customers are, how much GST you pay on purchases, and whether you export.
+
+**Customer mix.** Registered businesses can claim credit for the GST on your invoice. To them, an 18% charge is not a real cost, and many prefer or require registered vendors. Individual consumers cannot claim it, so to them your price simply goes up by the tax.
+
+**Input tax.** If you buy a lot of taxable inputs, registration turns that GST into credit.
+
+**Exports.** You can only make a legally zero-rated export, with a refund of the tax on inputs, if you are registered.
+
+### A worked example
+
+A video editor earns ₹18 lakh a year, all from Indian companies. In the year she buys:
+
+| Purchase | Value before GST | GST at 18% |
+| --- | --- | --- |
+| Laptop and monitor | ₹1,50,000 | ₹27,000 |
+| Software subscriptions | ₹60,000 | ₹10,800 |
+| Studio rent from a registered landlord | ₹2,40,000 | ₹43,200 |
+| Total |  | ₹81,000 |
+
+**Unregistered:** she cannot charge GST, and the ₹81,000 is a cost. Her clients pay ₹18 lakh.
+
+**Registered:** she charges 18% on ₹18 lakh, which is ₹3,24,000. Her clients claim it back, so their real cost does not change. She pays the government ₹3,24,000 minus ₹81,000 of credit, which is ₹2,43,000. Her income stays at ₹18 lakh and she has saved ₹81,000 of cost, less the time or fees for monthly or quarterly returns.
+
+If her clients were individuals instead of companies, registration would make her 18% more expensive to them. Then the decision flips.
+
+An older version of this advice said voluntary registration locks you in for a year. That restriction was removed from the rules in January 2018. A voluntarily registered person can apply to cancel, subject to the normal cancellation process and to paying back credit on stock and capital goods held on the date of cancellation.
+
+<ToolLink app="money" tool="gst" />
+
+## 5. How to register, step by step
+
+Registration is free and done online on the GST portal in form GST REG-01. A professional is not required.
+
+```mermaid
+flowchart TD
+  A["Part A: PAN, mobile, email<br/>OTP verification"] --> B["Get a temporary reference number (TRN)"]
+  B --> C["Part B: business details, place of business,<br/>bank account, goods and services (HSN/SAC)"]
+  C --> D["Aadhaar authentication<br/>(biometric and photo at a GSK if selected)"]
+  D --> E["Application reference number (ARN)"]
+  E --> F{"Officer review"}
+  F -- "Clarification needed" --> G["Reply to notice in REG-03 within 7 working days"]
+  G --> F
+  F -- "Approved" --> H["GSTIN and certificate REG-06"]
+```
+
+### Documents you need
+
+- PAN of the business (your own PAN for a proprietorship).
+- Aadhaar of the proprietor, partners or directors.
+- Proof of the principal place of business: electricity bill, property tax receipt or ownership document, plus a rent agreement or a consent letter from the owner if the place is not yours.
+- Bank account proof: a cancelled cheque, passbook page or statement showing the account holder's name.
+- For companies and LLPs: certificate of incorporation, and authorisation for the signatory.
+- A photograph of the proprietor or the authorised signatory.
+
+A home address can be the principal place of business. Many freelancers and online sellers register at home with a consent letter from the owner if the house is in a parent's name.
+
+### Timelines and the simplified route
+
+If Aadhaar authentication succeeds and the officer raises no query, registration is usually approved within a few working days. Applications flagged as risky may need physical verification or a biometric visit to a GST Suvidha Kendra.
+
+On the recommendation of the 56th GST Council meeting, an optional simplified registration scheme started on **1 November 2025**. It is meant for low-risk applicants and for those who expect their output tax on supplies to registered businesses to be no more than **₹2.5 lakh a month**. Registration under this route is automated within three working days. The ₹2.5 lakh figure is a limit on monthly tax to business buyers. It is not a turnover threshold for deciding whether you need to register.
+
+### The effective date matters
+
+If you apply within 30 days of becoming liable, registration takes effect from the date you became liable. If you apply late, it takes effect from the date of grant, but tax is still due on everything you sold after crossing the threshold, with interest. You cannot recover that tax from customers you have already billed without GST.
+
+The practical point: keep a monthly running total of turnover once you pass about ₹15 lakh, so the crossing date is never a surprise.
+
+## 6. Rates and classification after GST 2.0
+
+From **22 September 2025**, GST moved to two main rates, **5%** and **18%**, with a **40%** rate for a short list of luxury and sin goods. A few special rates remain, such as nil-rated essentials and low rates for precious metals and rough diamonds.
+
+| Rate | Typical examples (check your exact item) |
+| --- | --- |
+| Nil or exempt | Unprocessed food grains, fresh vegetables, many healthcare and education services |
+| 5% | Many packaged foods, everyday goods and some services |
+| 18% | Most services, including IT, consulting, design, advertising and most manufactured goods |
+| 40% | Tobacco products, some luxury cars and similar items |
+
+Your rate depends on the **classification** of what you sell:
+
+- goods use **HSN** codes (Harmonised System of Nomenclature);
+- services use **SAC** codes (Services Accounting Codes).
+
+Find your code in the CBIC rate schedules or the HSN search on the GST portal. A wrong code is one of the most common reasons for a notice, because it usually means a wrong rate.
+
+How many digits to show on invoices depends on your turnover in the previous year:
+
+| Previous year aggregate turnover | HSN digits on tax invoices |
+| --- | --- |
+| Up to ₹5 crore | 4 digits (may be omitted on invoices to unregistered buyers) |
+| Above ₹5 crore | 6 digits |
+
+The practical point: when a rate changes, it applies from the date of the notification. Update your invoice templates and price lists that day, and keep the notification number in your records.
+
+## 7. Tax invoices, bills of supply and credit notes
+
+A registered regular taxpayer must issue a **tax invoice** for every taxable supply. Rule 46 of the CGST Rules lists what it must contain:
+
+- your name, address and GSTIN;
+- a serial number of up to 16 characters, unique for the financial year;
+- the date of issue;
+- the buyer's name, address and GSTIN (if registered);
+- HSN or SAC code;
+- description, quantity and unit of goods, or a description of the service;
+- taxable value, after discounts;
+- rate and amount of CGST, SGST or UTGST, IGST and cess, shown separately;
+- place of supply, with the state name, for inter-state supplies;
+- whether tax is payable under reverse charge;
+- your signature or digital signature.
+
+For services, the invoice must be issued within 30 days of supplying the service. For goods, it must be issued at or before removal or delivery.
+
+Other documents you will use:
+
+| Document | When |
+| --- | --- |
+| Bill of supply | You are a composition dealer, or the supply is exempt. No GST is shown. |
+| Credit note | The value goes down after the invoice, for example a return or a discount. |
+| Debit note | The value goes up after the invoice. |
+| Receipt voucher | You receive an advance for services. |
+| Self-invoice | You must pay tax under reverse charge on a purchase from an unregistered supplier. |
+
+A free invoice generator that runs in your browser and keeps your data on your device:
+
+<ToolLink app="documents" tool="invoice" />
+
+The practical point: number invoices in one continuous series per financial year and never reuse or skip numbers. Gaps invite questions.
+
+## 8. Composition scheme or regular scheme?
+
+The composition scheme lets small businesses pay a flat percentage of turnover instead of normal GST, with lighter returns. The trade-off is that you cannot claim input tax credit and cannot charge GST to buyers, so registered buyers get no credit from you.
+
+| Feature | Regular scheme | Composition (goods, restaurants) | Composition for services (section 10(2A)) |
+| --- | --- | --- | --- |
+| Turnover limit | None | ₹1.5 crore (₹75 lakh in some special category states) | ₹50 lakh |
+| Tax | Normal rate on each sale | 1% for traders and manufacturers, 5% for restaurants | 6% |
+| Input tax credit | Yes | No | No |
+| Invoice | Tax invoice | Bill of supply | Bill of supply |
+| Inter-state outward supply | Allowed | Not allowed | Not allowed |
+| Sales through e-commerce operators | Allowed | Goods allowed from 1 October 2023, with conditions | Not allowed for most |
+| Returns | GSTR-1 and GSTR-3B | CMP-08 quarterly, GSTR-4 yearly | CMP-08 quarterly, GSTR-4 yearly |
+
+The tax rates above are the combined CGST and SGST rates.
+
+Composition suits a low-margin trader who sells to consumers inside one state, such as a neighbourhood grocery. It rarely suits a business with high input costs or business buyers. A handmade goods seller buying ₹6 lakh of taxable material, for example, loses all that credit under composition.
+
+The practical point: compare the flat composition tax with your net tax under the regular scheme (output tax minus credit). If your buyers are mostly registered businesses, the regular scheme usually wins even when composition looks cheaper.
+
+## 9. Returns and the filing calendar
+
+Most small regular taxpayers file two returns:
+
+- **GSTR-1**: the list of your outward supplies. Your buyers' credit comes from this.
+- **GSTR-3B**: the summary return where you declare tax due, claim credit and pay.
+
+If your aggregate turnover in the previous year was up to **₹5 crore**, you can opt for **QRMP** (Quarterly Return Monthly Payment). Under QRMP you file GSTR-1 and GSTR-3B each quarter, pay tax monthly in the first two months of each quarter through form PMT-06, and may upload B2B invoices monthly through the Invoice Furnishing Facility (IFF) so your business buyers get credit sooner.
+
+| Return | Who | Usual due date |
+| --- | --- | --- |
+| GSTR-1 (monthly) | Monthly filers | 11th of the next month |
+| IFF (optional) | QRMP filers, months 1 and 2 | 13th of the next month |
+| GSTR-1 (quarterly) | QRMP filers | 13th of the month after the quarter |
+| PMT-06 | QRMP filers, months 1 and 2 | 25th of the next month |
+| GSTR-3B (monthly) | Monthly filers | 20th of the next month |
+| GSTR-3B (quarterly) | QRMP filers | 22nd or 24th of the month after the quarter, by state |
+| CMP-08 | Composition dealers | 18th of the month after the quarter |
+| GSTR-4 | Composition dealers | 30th April after the year |
+| GSTR-9 | Annual return | 31st December after the year; check whether it is optional for your turnover that year |
+
+Due dates are often extended by notification. The portal shows the current dates.
+
+### Late fees and interest
+
+Late GSTR-3B attracts a late fee of **₹50 a day** (₹25 CGST plus ₹25 SGST), or **₹20 a day** for a nil return, subject to caps that depend on turnover. Tax paid late attracts interest under section 50, generally at **18% a year** on the net cash liability.
+
+### Changes from the July 2025 tax period
+
+Two changes made late filing much riskier:
+
+1. **Table 3.2 of GSTR-3B is locked.** The values of inter-state supplies to unregistered persons, composition dealers and UIN holders are auto-filled from your GSTR-1 and can no longer be edited in GSTR-3B. Fix errors in GSTR-1 or through amendments instead.
+2. **Three-year time bar.** Under sections 37(5) and 39(11), added by the Finance Act 2023, a return cannot be filed more than three years after its due date. A business that ignores old returns may find them permanently closed, while the tax and notices remain.
+
+The practical point: file nil returns on time even in a month with no sales. A missed nil return costs a late fee and, after a few months, can lead to cancellation of registration.
+
+## 10. Input tax credit: when you can claim it
+
+Section 16 of the CGST Act sets the conditions. You can claim credit on a purchase only if:
+
+1. you hold a tax invoice or debit note;
+2. you have received the goods or services;
+3. the supplier has reported the invoice in their GSTR-1, so it appears in your **GSTR-2B**;
+4. the tax has actually been paid to the government;
+5. you have filed your own return.
+
+Two more rules catch many small businesses:
+
+- **The 180-day rule.** If you do not pay the supplier the invoice value plus tax within 180 days of the invoice date, you must reverse the credit with interest. You can claim it again once you pay.
+- **The time limit.** Under section 16(4), credit for a financial year must be claimed by **30 November** of the next year, or the date you file the annual return, whichever is earlier.
+
+### Blocked credits
+
+Section 17(5) blocks credit on some purchases even when they are used in business. The main ones are:
+
+- motor vehicles for transporting people with up to 13 seats, except when you are in the business of transporting people, training drivers or selling such vehicles;
+- food and beverages, outdoor catering, beauty treatment, health services and cosmetic surgery, with narrow exceptions;
+- club, health and fitness memberships;
+- construction of immovable property on your own account, other than plant and machinery;
+- goods or services used for personal consumption;
+- goods lost, stolen, destroyed, written off or given away as gifts or free samples.
+
+### The Invoice Management System
+
+Since **1 October 2024**, the Invoice Management System (IMS) on the portal shows every invoice your suppliers report. You can **accept**, **reject** or keep each one **pending**. Accepted invoices flow into your GSTR-2B. Rejecting a wrong invoice protects you from claiming credit you are not entitled to.
+
+```mermaid
+flowchart LR
+  S["Supplier files GSTR-1 or IFF"] --> I["Invoice appears in your IMS"]
+  I -- "Accept" --> B["GSTR-2B: credit available"]
+  I -- "Reject" --> R["Supplier must correct"]
+  I -- "Pending" --> P["Carried forward to a later period"]
+  B --> T["Claim in GSTR-3B"]
+```
+
+The practical point: reconcile your purchase register with GSTR-2B every month before you file GSTR-3B. Chase suppliers who have not reported your invoices while the amounts are small.
+
+## 11. Reverse charge: when the buyer pays
+
+Normally the seller collects and pays GST. Under reverse charge (RCM), the buyer pays it instead. Small businesses most often meet RCM in these cases:
+
+| Purchase | Who pays GST |
+| --- | --- |
+| Legal services from an individual advocate or a law firm to a business entity | The business buyer |
+| Goods transport agency services, in specified cases | The buyer, if registered and the GTA has not opted to pay forward charge |
+| Sponsorship services to a business entity | The business buyer |
+| Renting of commercial (non-residential) property by an unregistered landlord to a registered tenant, from 10 October 2024 | The registered tenant, except composition dealers |
+| Import of services, such as software subscriptions billed from abroad to a business | The Indian business buyer |
+| Services from a director to the company | The company |
+
+You pay RCM tax in cash, not from credit, and then usually claim it as credit in the same return if the purchase is for business. For a purchase from an unregistered supplier, you also issue a self-invoice.
+
+The practical point: if you rent an office from an individual who is not registered, you now owe 18% GST on the rent yourself. Budget for it in cash.
+
+## 12. E-invoicing and e-way bills
+
+**E-invoicing** means reporting each B2B invoice to the Invoice Registration Portal (IRP), which returns an Invoice Reference Number (IRN) and a signed QR code. It is compulsory if your aggregate turnover exceeded **₹5 crore** in any financial year from 2017-18 onwards. Once you cross it, the obligation stays even if turnover later falls.
+
+From **1 April 2025**, taxpayers with aggregate turnover of **₹10 crore or more** cannot report an invoice to the IRP more than **30 days** after its date. An invoice not reported is not a valid tax invoice, and your buyer may lose credit.
+
+An **e-way bill** is needed to move goods worth more than **₹50,000** in one consignment, with some state-level variations for intra-state movement. It is generated on the e-way bill portal before the goods move. Most courier and marketplace logistics generate it for you, but the responsibility stays with the supplier.
+
+## 13. Exports and the LUT
+
+Exports of goods and services are **zero-rated**. That means no GST is charged to the foreign buyer, but you can still claim credit on inputs. There are two ways to export:
+
+1. **Under a Letter of Undertaking (LUT)**, filed in form GST RFD-11 at the start of each financial year. You invoice without IGST and claim a refund of unused input credit.
+2. **On payment of IGST**, then claim a refund of the IGST paid.
+
+Almost all small exporters use the LUT route because it avoids blocking cash. Services count as exports only if all five tests in section 2(6) of the IGST Act are met, including receipt in convertible foreign exchange or in rupees where RBI permits. The full method, with the documents banks issue and the 15-month rule for receiving export payments, is in the export-of-services guide linked below.
+
+## 14. Notices, penalties and appeals
+
+Most GST notices to small businesses come from automated matching. Typical triggers are:
+
+- sales in your GSTR-1 lower than the TCS data reported by e-commerce operators (GSTR-8);
+- credit in GSTR-3B higher than GSTR-2B;
+- tax in GSTR-3B lower than in GSTR-1;
+- e-way bills generated with no matching sales;
+- returns not filed.
+
+The notice usually arrives as a scrutiny notice (ASMT-10) or a pre-show-cause intimation (DRC-01A), then a show cause notice (DRC-01) if not resolved.
+
+For tax periods from **FY 2024-25 onwards**, demands are raised under the new **section 74A**, which replaced the separate sections 73 and 74 for those years. In non-fraud cases, the penalty is generally **10% of the tax due or ₹10,000, whichever is higher**, and it can be lower if you pay the tax and interest early. Fraud, wilful misstatement or suppression carries a much higher penalty and, above certain amounts, prosecution under section 132.
+
+If you disagree with an order, the first appeal is to the appellate authority in form APL-01, generally within three months of the order, with a pre-deposit of 10% of the disputed tax. A second appeal lies to the GST Appellate Tribunal. Check the portal for the current filing route in your state.
+
+The practical point: answer every notice in writing within the time given, even if only to ask for more time. Ignored notices become ex parte orders, which are far harder to undo than a reply with a reconciliation.
+
+## 15. India and the world
+
+India's threshold is low compared with many countries, and its e-commerce rules are stricter. The table compares registration rules for small businesses.
+
+| Country | Tax | Registration threshold | Notes |
+| --- | --- | --- | --- |
+| India | GST | ₹40 lakh goods, ₹20 lakh services (lower in some states) | Many supplies need registration at any turnover |
+| United Kingdom | VAT | £90,000 of taxable turnover in the last 12 months | Rolling 12-month test, plus a 30-day forward test |
+| Australia | GST | AUD 75,000 (AUD 150,000 for non-profits) | Ride-sourcing drivers register at any turnover |
+| Singapore | GST | SGD 1 million of taxable turnover | Overseas digital service suppliers have separate rules |
+| Canada | GST/HST | CAD 30,000 in four consecutive quarters | "Small supplier" rule |
+| United States | State sales tax | Set by each state; many use about USD 100,000 of sales into the state | No federal sales tax; follows the 2018 Wayfair decision |
+| European Union | VAT | Set by each member state; an EU-wide SME scheme from 1 January 2025 caps total EU turnover at €100,000 | No single EU threshold |
+
+Two differences matter for Indian businesses that sell abroad:
+
+1. **Selling digital services to foreign consumers** may make you liable for VAT in the buyer's country, often from the first sale. The UK, the EU, Australia and Singapore all have such rules for non-resident suppliers.
+2. **Selling physical goods to US consumers** may create sales tax obligations in individual states once you cross that state's threshold. Marketplaces often collect it for you.
+
+## 16. A twelve-month compliance checklist
+
+| When | Task |
+| --- | --- |
+| Every month, by the 10th | Reconcile purchases with GSTR-2B and IMS. Accept or reject invoices. |
+| Monthly or quarterly | File GSTR-1 (or IFF), then GSTR-3B. Pay tax and any RCM in cash. |
+| Every month | Check the 180-day rule for unpaid supplier invoices. |
+| Every month | Download the e-commerce TCS statement and match it with your sales. |
+| Before 1 April | File the LUT for the new financial year if you export. |
+| April | Decide QRMP or monthly filing for the year. Check whether turnover now needs 6-digit HSN or e-invoicing. |
+| April | Check whether the composition scheme still fits. |
+| By 30 November | Claim any missed credit of the previous year. Issue credit notes for that year. |
+| By 31 December | File the annual return if it applies to you. |
+| Whenever rates change | Update price lists, invoice templates and HSN mapping on the effective date. |
+
+## 17. Common mistakes, and the fix for each
+
+| Mistake | Fix |
+| --- | --- |
+| Leaving out exports when checking the threshold | Count all supplies under your PAN, including zero-rated exports. |
+| Assuming a marketplace seller below ₹40 lakh needs nothing | Use the enrolment route only if you sell in one state and make no inter-state sales; otherwise register. |
+| Charging 18% to a foreign client "because I am registered" | File the LUT and invoice the export without IGST. |
+| Claiming credit on invoices not in GSTR-2B | Claim only what appears in GSTR-2B. Chase the supplier for the rest. |
+| Claiming credit on a car, staff lunches or gifts | These are blocked under section 17(5). |
+| Forgetting RCM on rent from an unregistered landlord | Pay 18% in cash on the rent from 10 October 2024, then claim credit. |
+| Not filing nil returns | File them. They take two minutes and avoid late fees and cancellation. |
+| Ignoring a DRC-01A or ASMT-10 | Reply with a reconciliation within the time given. |
+
+## 18. Frequently asked questions
+
+**Do I need GST to open a current account or sell on Instagram?**
+A current account does not legally need GST, though some banks ask for a registration document; Udyam, a shop licence or GST can work. Selling on your own Instagram page is not selling through an e-commerce operator that collects TCS, so the normal threshold applies, unless you ship goods to other states.
+
+**Can I register with my home address?**
+Yes. Use an electricity bill or property tax receipt, plus a consent letter from the owner if the house is not in your name.
+
+**I crossed ₹20 lakh in February. What now?**
+Apply within 30 days of the day you crossed. From that day, charge GST on new invoices. You may need to pay tax on sales between the crossing date and registration, from your own pocket if you did not charge it.
+
+**Can I cancel registration if my turnover falls?**
+Yes, if you are no longer liable. Apply in form REG-16, file a final return in GSTR-10, and pay back credit on stock and capital goods you hold.
+
+**Does GST apply to my salary from a job?**
+No. Employment is outside GST.
+
+**Is GST the same as income tax?**
+No. GST is a tax on sales. Income tax is on your profit. You need to handle both. The presumptive tax guide below covers the income-tax side for small businesses and freelancers.
+
+## Related guides in this hub
+
+- [Export of services from India: GST zero-rating, LUT, FIRA and the 15-month rule](/blog/export-of-services-gst-lut-india/)
+- [Selling on Amazon, Flipkart and Meesho: GST registration, TCS, TDS and your books](/blog/sell-on-amazon-flipkart-meesho-gst-tcs/)
+- [Presumptive tax for freelancers and small businesses under the Income-tax Act 2025](/blog/presumptive-tax-section-58-freelancers-small-business/)
+- [YouTube and creator income in India: income tax, GST, US withholding and disclosure rules](/blog/youtube-creator-income-tax-gst-india/)
+
+## Where to check the current rules
+
+- GST portal: [gst.gov.in](https://www.gst.gov.in/)
+- CBIC tax information: [taxinformation.cbic.gov.in](https://taxinformation.cbic.gov.in/)
+- GST Council notifications and press releases: [gstcouncil.gov.in](https://gstcouncil.gov.in/)
+- E-invoice portal: [einvoice6.gst.gov.in](https://einvoice6.gst.gov.in/)
+
+The full list of sources used for this guide is shown below the post.

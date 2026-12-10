@@ -1,0 +1,182 @@
+---
+title: "Selling on Amazon, Flipkart and Meesho: GST registration, TCS, TDS and your books"
+description: "The three tax layers for Indian marketplace sellers: GST registration vs the single-state enrolment option, 0.5% GST TCS under section 52, 0.1% income-tax TDS under section 393 (old 194-O), reconciliation and deductible costs."
+slug: sell-on-amazon-flipkart-meesho-gst-tcs
+hub: business
+category: selling-online
+subcategory: amazon-flipkart-meesho
+tags:
+  - ecommerce
+  - marketplace
+  - amazon-india
+  - flipkart
+  - meesho
+  - gst-tcs
+  - 194-o
+type: supporting
+tldr: "Selling goods on Indian marketplaces triggers three separate tax layers: income tax on profit from the first rupee, GST (compulsory for inter-state sales, with a single-state enrolment option under Notification 34/2023 for small intra-state unregistered sellers), and two platform deductions—0.5% GST TCS under section 52 and 0.1% income-tax TDS under section 393(1) (formerly section 194-O). Both deductions are credits you can claim, not extra taxes, provided you reconcile them against GSTR-8 and AIS/26AS and keep purchase invoices for every rupee of stock."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf
+  - https://gstcouncil.gov.in/node/4391
+  - https://www.gstcouncil.gov.in/sites/default/files/2024-09/central-tax-15-2024-11072024.pdf
+  - https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2087659
+  - https://traces61contents.tdscpc.gov.in/en/tds-2025-2026.html
+  - https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-tax-deducted-source
+  - https://www.gst.gov.in/
+---
+
+<NotAdvice />
+
+Listing a product on Amazon, Flipkart, Meesho or an ONDC seller app takes an afternoon. Understanding the tax plumbing behind the first payout takes longer, because three separate rules apply to the same order and they do not share thresholds.
+
+This guide separates the three layers, shows how the marketplace's two automatic deductions come back to you, and lists the records that keep your profit from being over-taxed. For the full GST framework, read the [GST pillar guide for small businesses](/blog/gst-for-small-business-india/).
+
+## The three tax layers on every marketplace order
+
+| Layer | What it taxes | Trigger | Where you reconcile it |
+| --- | --- | --- | --- |
+| Income tax | Your net profit (sales minus costs) | Any profit at all (from ₹0) | Income tax return (ITR-3 or ITR-4) |
+| GST | Each taxable sale of goods | Channel rules and turnover thresholds | GSTR-1 and GSTR-3B (or CMP-08) |
+| GST TCS (section 52) | 0.5% of net taxable supplies through the operator | Sale by a registered seller on a TCS marketplace | GST portal TCS credit, matched to operator's GSTR-8 |
+| Income-tax TDS (section 393(1), old 194-O) | 0.1% of gross sales facilitated by the operator | Marketplace sales above the exemption conditions | AIS and Form 26AS on the income tax portal |
+
+```mermaid
+flowchart LR
+  C["Buyer pays ₹1,180<br/>(₹1,000 + ₹180 GST)"] --> M["Marketplace<br/>(ECO)"]
+  M -- "Deducts commission,<br/>shipping & ads" --> F["Platform fees"]
+  M -- "0.5% GST TCS = ₹5<br/>(filed in GSTR-8)" --> G1["Your GST Electronic<br/>Cash Ledger"]
+  M -- "0.1% Income-tax TDS = ₹1<br/>(old 194-O)" --> G2["Your AIS / Form 26AS<br/>tax credit"]
+  M -- "Net settlement" --> B["Your bank account"]
+```
+
+Neither the 0.5% GST TCS nor the 0.1% income-tax TDS is an extra tax on your margin. Both are **prepayments** credited to your accounts with the government. You lose them only if you forget to claim them.
+
+## Do you need GST registration to sell on a marketplace?
+
+The headline thresholds (₹40 lakh for goods, ₹20 lakh for services) do not apply cleanly to marketplaces. Section 24 of the CGST Act requires a seller of goods through a TCS-collecting e-commerce operator to register regardless of turnover, **unless** the seller qualifies for the single-state enrolment route.
+
+| How you sell | GST requirement |
+| --- | --- |
+| Goods on a marketplace, shipping **across India** (inter-state) | Compulsory GST registration from ₹0 |
+| Goods on a marketplace, **intra-state only**, below threshold | Optional **Enrolment ID** route under Notification 34/2023 (no full GSTIN needed), if the marketplace supports intra-state-only sellers |
+| Goods on your **own website or Instagram**, intra-state only | ₹40 lakh threshold in most states (₹20 lakh in listed states) |
+| Goods on your own website, shipping to another state | Compulsory GST registration from ₹0 |
+| Services through a marketplace (outside section 9(5)) | ₹20 lakh threshold (Notification 65/2017) |
+
+### How the single-state enrolment option works
+
+Under **Notification 34/2023-Central Tax** (dated 31 July 2023), a small unregistered goods seller can sell through an e-commerce operator without full GST registration if all five conditions are met:
+
+1. No inter-state supply of goods is made.
+2. Supplies through e-commerce operators happen in **one state or union territory only**.
+3. The seller has a PAN.
+4. Before making any sale, the seller declares the PAN, address and state on the GST portal and obtains an **enrolment number**.
+5. Total turnover stays below the normal registration threshold.
+
+In practice, national reach is the main reason people join Amazon or Flipkart. Restricting orders to one state cuts your audience sharply, and not every marketplace flow supports enrolment-only accounts smoothly. Meesho and local ONDC catalogues use intra-state seller flows more often. The moment you turn on pan-India shipping, you need a full GSTIN.
+
+### Composition scheme on marketplaces
+
+From **1 October 2023** (following Notification 36/2023-Central Tax and related amendments), eligible **composition taxpayers** can supply **goods** through e-commerce operators within their state, subject to scheme rules. Composition means a flat 1% tax on turnover and no input tax credit.
+
+That still blocks inter-state sales and blocks input credit on marketplace commissions (which carry 18% GST). Look at the numbers before picking composition: if platform commissions, ads and shipping take 25% of your sale price, 18% GST on those fees is **4.5% of your sale price**. Under the regular scheme, you recover that 4.5% as input credit. Under composition, you absorb it as a dead cost.
+
+## Worked example: one ₹1,000 order on a marketplace
+
+Suppose you sell a kitchen item for ₹1,000 plus 18% GST (₹1,180 paid by the buyer), bought wholesale for ₹500 plus 18% GST (₹590 paid to your supplier). Platform commission, shipping and ad fees total ₹250 plus 18% GST (₹295).
+
+| Item | Amount (₹) | GST component (₹) |
+| --- | --- | --- |
+| Sale price to buyer | 1,000 | +180 output GST |
+| Wholesale purchase of product | 500 | −90 input tax credit |
+| Marketplace commission, shipping and ads | 250 | −45 input tax credit |
+| Net GST payable (before TCS) |  | **45** |
+| GST TCS deducted by marketplace (0.5% of ₹1,000) |  | −5 (already in cash ledger) |
+| Extra GST cash you pay with GSTR-3B |  | **40** |
+| Income-tax TDS deducted (0.1% of ₹1,000) | 1 | Credit in AIS/26AS |
+| Your pre-tax profit (₹1,000 − ₹500 − ₹250) | **250** | Taxed under income tax |
+
+<Chart spec={{ type: "bar", title: "Where ₹1,180 paid by the buyer goes (₹)", unit: "₹", data: [ { label: "Wholesale product cost", value: 500 }, { label: "Marketplace fees & shipping", value: 250 }, { label: "Your pre-tax profit", value: 250 }, { label: "Net GST remitted (you + suppliers + TCS)", value: 180 } ] }} />
+
+Now imagine the same seller bought the ₹500 product in cash without a tax invoice:
+
+- You lose the ₹90 GST credit, so your GST outflow jumps from ₹45 to ₹135.
+- Worse, if you cannot substantiate the ₹500 purchase in your books, you risk paying income tax on ₹750 instead of ₹250.
+
+Documented purchase invoices are the single highest-return habit in Indian e-commerce.
+
+## Understanding the two platform deductions
+
+### 1. GST TCS at 0.5% (section 52 CGST Act)
+
+Notification **15/2024-Central Tax** (effective **10 July 2024**) cut the GST TCS rate in half, from 1% to **0.5%** of the net value of taxable supplies made through the operator:
+
+- **0.25% CGST + 0.25% SGST/UTGST** on intra-state supplies;
+- **0.5% IGST** on inter-state supplies.
+
+"Net value" means sales minus customer returns in that month. The operator files **GSTR-8** by the 10th of the next month. You log in to the GST portal, go to **TDS and TCS Credit Received**, review the operator's figures, and accept them. The accepted amount lands in your **Electronic Cash Ledger**, where it pays your GSTR-3B tax (or can be refunded if unused).
+
+**Never file GSTR-1 below GSTR-8 without a clear reconciliation.** The GST system compares your GSTR-1 sales with the total reported by Amazon, Flipkart and Meesho in GSTR-8. Mismatches are among the fastest triggers for an automated scrutiny notice (ASMT-10). Differences happen legitimately because of timing around month-end shipments and returns—keep a monthly reconciliation sheet showing why.
+
+### 2. Income-tax TDS at 0.1% (section 393(1), formerly section 194-O)
+
+Effective **1 October 2024**, the TDS rate deducted by e-commerce operators on gross sales facilitated was reduced from 1% to **0.1%** (higher if you fail to furnish your PAN). Under the Income-tax Act, 2025 (effective 1 April 2026), this rule sits inside the consolidated **section 393(1)** resident TDS table.
+
+Notice the base: **gross sales**, before subtracting commissions, shipping or ad spend, and often before returns settled later. That means the gross figure in your AIS may look higher than the net bank settlements you received. Do not report only net bank payouts as your turnover; report gross sales as revenue and deduct commissions, shipping, ads and returns as expenses so your books match AIS cleanly.
+
+Individual and HUF sellers have a statutory exemption from 194-O / section 393 e-commerce TDS if gross sales through the operator do not exceed ₹5 lakh in the year and PAN/Aadhaar is furnished. Confirm how each marketplace applies the threshold in its seller payout settings.
+
+## The expense ledger that survives scrutiny
+
+Every genuine business cost reduces your taxable profit when backed by invoices:
+
+| Expense | Tax treatment | Proof to keep |
+| --- | --- | --- |
+| Stock bought for resale | Cost of goods sold (opening stock + purchases − closing stock) | Tax invoices in your business name |
+| Marketplace commission, closing and fixed fees | Fully deductible; 18% GST eligible as ITC | Monthly tax invoice from the marketplace |
+| Shipping, packaging, tapes, labels | Fully deductible | Courier and packaging supplier bills |
+| Sponsored product ads and coupons | Fully deductible | Platform ad invoices |
+| Product photography and listing design | Fully deductible | Designer or studio invoice |
+| Returns, damaged stock, write-offs | Deductible when documented; note GST credit reversal rules on written-off stock | Return reports and damage log |
+| Laptop, barcode printer, camera | Capitalised and depreciated by asset block | Purchase invoice |
+
+Small sellers with turnover up to ₹2 crore (or ₹3 crore if cash receipts are 5% or less) can also consider **presumptive taxation under section 58** (6% on digital receipts), which works well if your real net margin exceeds 6%. If your real net margin after ads and returns is 3% to 5%, keeping normal books saves tax. See the [presumptive tax guide](/blog/presumptive-tax-section-58-freelancers-small-business/).
+
+<ToolLink app="money" tool="gst" />
+
+## Selling used personal items vs running a business
+
+Selling your own used laptop or furniture on OLX or a classifieds site is not a business. Personal effects sold occasionally are outside business income and GST. Buying ten refurbished phones to resell at a margin is a business from day one—taxable on the profit and subject to GST rules. Tax law looks at intent, frequency and organisation, not at whether you have a shopfront.
+
+## India and the world: how marketplaces handle sales tax
+
+| Region | Who collects sales tax / VAT on marketplace orders? | What the small seller still does |
+| --- | --- | --- |
+| India | The **seller** charges GST and files GSTR-1/3B; the marketplace collects 0.5% TCS and 0.1% income-tax TDS | Registers (or enrols intra-state), reconciles GSTR-8 and AIS, manages ITC |
+| United States | **Marketplace facilitator laws** in almost every state require Amazon/eBay/Etsy to collect and remit state sales tax directly | Tracks federal/state income tax (Form 1099-K) and direct D2C store nexus |
+| United Kingdom | Online marketplaces are **deemed suppliers** for many overseas-seller orders and imported consignments up to £135 | UK sellers register for VAT above £90,000 |
+| European Union | Marketplaces collect VAT on specified cross-border B2C imports up to €150 and non-EU seller supplies | EU sellers use domestic thresholds or the EU SME / OSS schemes |
+
+India places more day-to-day return filing on the seller than the US facilitator model does. Building a monthly reconciliation routine early is therefore essential before you scale SKU counts or add a second marketplace.
+
+## Monthly routine for marketplace sellers
+
+1. **By the 5th:** Download the monthly MTR (Merchant Tax Report) / GST sales report, commission invoices, ad invoices and return logs from every marketplace.
+2. **By the 10th:** Reconcile marketplace sales against your own records and check GSTR-2B / IMS for supplier and marketplace fee invoices.
+3. **By the 11th (or quarterly under QRMP):** File GSTR-1 with B2C state-wise totals and B2B invoices (for business buyers who entered a GSTIN).
+4. **After the 10th:** Accept the marketplace's TCS credit from GSTR-8 on the GST portal.
+5. **By the 20th:** File GSTR-3B and pay the balance tax using ITC and the TCS cash ledger.
+6. **Every quarter:** Check AIS for 0.1% income-tax TDS credits and pay advance tax if due.
+
+## Related guides
+
+- [GST for small businesses and sellers in India: the complete guide](/blog/gst-for-small-business-india/)
+- [Presumptive tax for freelancers and small businesses under the Income-tax Act 2025](/blog/presumptive-tax-section-58-freelancers-small-business/)
+- [Udyam registration and MSME benefits in India: the 2025 limits, 45-day payment rule and loans](/blog/udyam-registration-msme-benefits-india/)
+- [YouTube and creator income in India: income tax, GST, US withholding and disclosure rules](/blog/youtube-creator-income-tax-gst-india/)

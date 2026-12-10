@@ -1,0 +1,149 @@
+---
+title: "Udyam registration and MSME benefits in India: the 2025 limits, 45-day payment rule and loans"
+description: "How India's revised MSME limits (from 1 April 2025) work, how to register free on Udyam or Udyam Assist, what the 45-day payment law and Income-tax Act 2025 section 37(2)(g) mean for suppliers and buyers, and how MUDRA, CGTMSE and TReDS fit in."
+slug: udyam-registration-msme-benefits-india
+hub: business
+category: setup-compliance
+subcategory: udyam-msme
+tags:
+  - udyam
+  - msme
+  - 45-day-payment-rule
+  - 43bh
+  - mudra-loan
+  - cgtmse
+  - treds
+type: supporting
+tldr: "From 1 April 2025, India's revised MSME limits cover businesses up to ₹2.5 crore investment / ₹10 crore turnover (Micro), ₹25 crore / ₹100 crore (Small), and ₹125 crore / ₹500 crore (Medium). Udyam registration is free, online and instant with Aadhaar and PAN; informal micro enterprises outside GST can enrol via the Udyam Assist Platform. Real benefits for Micro and Small manufacturing and service units include the 45-day buyer payment limit (enforced through Income-tax Act 2025 section 37(2)(g), formerly 43B(h)), TReDS invoice discounting, collateral-free MUDRA loans up to ₹20 lakh (Tarun Plus) and CGTMSE guarantees up to ₹10 crore."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.msme.gov.in/ministry/about-us/details/Title=What's-MSME-IzMzITMtQWa
+  - https://www.dcmsme.gov.in/MSMES-Pre-post-01.04.2025.docx
+  - https://www.india.gov.in/category/infrastructure-industries/subcategory/micro-small-medium-enterprises/details/information-on-udyam-assist-platform
+  - https://www.sidbi.in/en/udyam-assist-platform
+  - https://sansad.in/getFile/annex/271/AU242_M3RafH.pdf?source=pqars
+  - https://cajournal.icai.org/article-details/demystifying-section-43bh-a-deep-dive-into-micro-and-small-enterprises-payment-compliance
+  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&reg=3&lang=1
+  - https://www.cgtmse.in/Default/ViewFile/?id=1743176302611_CGTMSE%20-%20Scheme%20Document%20CGS%20I_updated%20as%20on%20Apr%201%202025.pdf&path=Page
+  - https://www.sidbi.in/en/treds
+  - https://udyamregistration.gov.in/
+---
+
+<NotAdvice />
+
+Udyam registration is the highest-leverage free registration available to an Indian small business, freelancer, agency or early startup. It takes ten minutes, costs zero rupees, requires no document uploads, and unlocks delayed-payment legal protection, priority-sector credit and government tenders.
+
+Yet many founders either skip it—or pay middlemen on lookalike websites—while others assume Udyam gives every benefit to every registrant, including traders and medium enterprises. This guide explains the **1 April 2025 revised MSME limits**, how to register safely, which benefits apply to whom, and how the 45-day payment rule works under the **Income-tax Act, 2025**.
+
+## Revised MSME classification limits (effective 1 April 2025)
+
+India uses a **composite criterion**: an enterprise must stay within **both** the investment limit (plant and machinery or equipment) **and** the annual turnover limit for a tier. If it crosses either limit, it moves up to the next tier. Export turnover is excluded when computing the turnover limit.
+
+| Tier | Old investment limit | **New investment limit (from 1 Apr 2025)** | Old turnover limit | **New turnover limit (from 1 Apr 2025)** |
+| --- | --- | --- | --- | --- |
+| **Micro** | ₹1 crore | **₹2.5 crore** | ₹5 crore | **₹10 crore** |
+| **Small** | ₹10 crore | **₹25 crore** | ₹50 crore | **₹100 crore** |
+| **Medium** | ₹50 crore | **₹125 crore** | ₹250 crore | **₹500 crore** |
+
+<Chart spec={{ type: "bar", title: "MSME annual turnover ceilings from 1 April 2025 (₹ crore)", unit: "₹ crore", data: [ { label: "Micro", value: 10 }, { label: "Small", value: 100 }, { label: "Medium", value: 500 } ] }} />
+
+Because the ceilings doubled (or multiplied 2.5x for investment), many growing agencies, D2C brands and workshops that were about to graduate out of Micro or Small now retain Micro and Small protections for much longer.
+
+## How to register for free (and avoid paid lookalikes)
+
+There is only **one** official portal: [udyamregistration.gov.in](https://udyamregistration.gov.in/). Registration is **100% free**. Websites charging ₹1,500 to ₹5,000 are private agents, not the government.
+
+1. Visit `udyamregistration.gov.in` and pick **For New Entrepreneurs who are not Registered yet as MSME**.
+2. Enter your **Aadhaar number** (of the proprietor, managing partner or authorised director) and verify by OTP.
+3. Validate your **PAN**. The portal pulls investment and turnover data automatically from Income Tax and GST databases.
+4. Enter your business name, entity type, bank account details, NIC activity code (manufacturing, services or trading) and employee count.
+5. Submit and verify the final OTP. You receive a permanent **Udyam Registration Number (URN)** and a downloadable certificate with a QR code.
+
+### Informal micro enterprises: the Udyam Assist Platform (UAP)
+
+Very small informal micro enterprises that are outside the GST system can obtain a Udyam Registration Number and Udyam Assist Certificate through authorised designated agencies on the **Udyam Assist Platform**, managed with SIDBI. It brings informal micro units into the formal priority-sector lending net without requiring GST registration.
+
+## The 45-day payment rule and section 37(2)(g) (old 43B(h))
+
+Late payments from large corporate buyers are the main cash-flow killer for Indian small businesses. Two laws work together to force buyers to pay on time:
+
+```mermaid
+flowchart TD
+  A["Micro or Small manufacturing/service<br/>supplier delivers goods or services"] --> B{"Written payment<br/>agreement?"}
+  B -- "No written agreement" --> C["Statutory due date:<br/>15 days from acceptance"]
+  B -- "Written agreement" --> D["Agreed date, capped at<br/>45 days maximum"]
+  C --> E{"Paid by due date<br/>(or within tax year)?"}
+  D --> E
+  E -- "Yes" --> F["Buyer deducts expense<br/>in the same tax year"]
+  E -- "No" --> G["Disallowed in buyer's tax return<br/>under section 37(2)(g) (old 43B(h))<br/>until actually paid; plus compound<br/>interest liability under MSMED Act"]
+```
+
+1. **Section 15 of the MSMED Act, 2006:** A buyer must pay a Micro or Small supplier by the agreed date, which **cannot exceed 45 days** from acceptance (or deemed acceptance). If there is no written credit agreement, the statutory deadline is **15 days**. Late payments attract compound interest at three times the RBI bank rate, enforceable through the **MSME Samadhaan** portal and state Micro and Small Enterprise Facilitation Councils (MSEFCs).
+2. **Section 37(2)(g) of the Income-tax Act, 2025 (formerly section 43B(h)):** Confirmed in the Government's July 2026 Rajya Sabha reply, if a buyer fails to pay a qualifying Micro or Small supplier within the section 15 deadline, the buyer **cannot claim that purchase as a tax-deductible expense** in the year it was incurred—the deduction is pushed to the year it is actually paid.
+
+### Two limits every founder must know
+
+- **Micro and Small only—not Medium.** A Medium enterprise (above ₹25 crore investment or ₹100 crore turnover) does **not** get the 45-day / section 37(2)(g) protection.
+- **Traders are generally excluded from delayed-payment protection.** The MSME Ministry's **2 July 2021 Office Memorandum** allowed retail and wholesale traders to register on Udyam, but restricted their benefits to **priority-sector lending**. Delayed-payment protection under the MSMED Act applies to qualifying **manufacturing and service** Micro and Small enterprises. Do not assume that printing a trader Udyam number on an invoice gives you automatic Samadhaan rights.
+
+**Practical step for service and manufacturing MSEs:** Put your **Udyam Registration Number**, your tier (**Micro** or **Small**), and your activity type (**Manufacturing** or **Services**) directly on every invoice, and email your Udyam certificate during client vendor onboarding. Many corporate accounts-payable teams run separate fast-track payment cycles for verified MSE vendors specifically to stay compliant with section 37(2)(g).
+
+<ToolLink app="documents" tool="invoice" />
+
+## Working capital and loans unlocked by Udyam
+
+| Scheme / platform | What it offers | Key eligibility and limits (checked 2026) |
+| --- | --- | --- |
+| **PM MUDRA Yojana (PMMY)** | Collateral-free business loans through banks, NBFCs and MFIs | **Shishu:** up to ₹50,000; **Kishore:** ₹50,000 to ₹5 lakh; **Tarun:** ₹5 lakh to ₹10 lakh; **Tarun Plus (from 24 Oct 2024):** ₹10 lakh to **₹20 lakh** for borrowers who previously took and successfully repaid a Tarun loan |
+| **CGTMSE credit guarantee** | Government-backed credit guarantee so banks lend without collateral | Guarantee ceiling raised to **₹10 crore** from **1 April 2025** (subject to lender and scheme guidelines) |
+| **TReDS** (RXIL, M1xchange, Invoicemart, etc.) | Electronic invoice discounting so MSMEs get cash early without recourse | Companies with turnover **above ₹250 crore** and all CPSEs were mandated to onboard (deadline 31 March 2025) |
+| **Public procurement & GeM** | Access to government tenders, EMD exemptions and purchase preference | Registered Micro and Small enterprises on GeM and central tenders |
+
+<ToolLink app="money" tool="emi" />
+
+### How TReDS works in practice
+
+If you supply a large corporate buyer (above ₹250 crore turnover) on 45-day credit terms, you upload the invoice on a **TReDS** platform. Once the corporate buyer accepts it digitally, multiple banks and financiers bid to discount the invoice, paying you in a couple of days at a competitive interest rate—based on the *buyer's* credit rating, not yours, and without recourse to you if the buyer pays late.
+
+## Should you register for Udyam before GST?
+
+Yes. Udyam has **no minimum turnover**. A brand-new sole proprietor, freelance developer, designer or workshop can get a Udyam certificate on day one—even before opening a current bank account (many banks accept Udyam as valid business proof for a current account) and long before crossing the ₹20 lakh / ₹40 lakh GST threshold.
+
+If you later obtain a GSTIN, update your Udyam profile so the portal syncs turnover automatically.
+
+## India and the world: how SME definitions compare
+
+| Jurisdiction | SME definition basis | Top SME ceiling | Delayed-payment law |
+| --- | --- | --- | --- |
+| **India** | Composite investment + annual turnover (from 1 Apr 2025) | Medium: ₹125 crore investment / ₹500 crore turnover (~USD 60M turnover) | MSMED Act 45-day cap + income-tax disallowance (section 37(2)(g)) |
+| **European Union** | Headcount + turnover or balance sheet | Medium: under 250 staff, turnover up to €50M or balance sheet up to €43M | Late Payment Directive: 30 days (public) / 60 days (B2B) with statutory interest |
+| **United Kingdom** | Headcount and Companies Act size thresholds | Medium: under 250 staff | Late Payment of Commercial Debts Act: statutory interest at Bank of England base + 8% |
+| **United States** | SBA industry-specific size standards (NAICS codes) | Varies widely by industry (often 500 employees for manufacturing or USD 10M–47M receipts for services) | Prompt Payment Act covers federal contracts; private B2B relies on contract terms |
+
+India is unusual in linking late B2B payments to Micro and Small suppliers directly to the **buyer's income-tax deduction**. For small Indian service providers and manufacturers, that tax link gives Udyam far sharper teeth than statutory interest alone.
+
+## Frequently asked questions
+
+**Can a solo freelancer or consultant get Udyam registration?**
+Yes. Select proprietorship, services, and the matching NIC code (for example, computer programming, design or management consultancy). It is free and valid as proof of business.
+
+**Does Udyam registration need renewal every year?**
+No. Your Udyam Registration Number is permanent. The portal updates classification from your ITR and GST filings; you only need to update details if your address, bank account, activities or GSTIN change.
+
+**I am a reseller/trader. Should I still register on Udyam?**
+Yes—Udyam helps with current account opening and priority-sector bank loans (including MUDRA). Just remember that the 45-day delayed-payment protection and section 37(2)(g) tax rule target manufacturing and service Micro and Small enterprises, not pure traders.
+
+**Do I need a company or LLP to get Udyam?**
+No. Sole proprietorships, partnerships, HUFs, LLPs, private limited companies, cooperatives and trusts can all register.
+
+## Related guides
+
+- [GST for small businesses and sellers in India: the complete guide](/blog/gst-for-small-business-india/)
+- [Presumptive tax for freelancers and small businesses under the Income-tax Act 2025](/blog/presumptive-tax-section-58-freelancers-small-business/)
+- [Selling on Amazon, Flipkart and Meesho: GST registration, TCS, TDS and your books](/blog/sell-on-amazon-flipkart-meesho-gst-tcs/)
+- [Export of services from India: GST zero-rating, LUT, FIRA and the 15-month rule](/blog/export-of-services-gst-lut-india/)

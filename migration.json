@@ -1,0 +1,113 @@
+{
+  "hub": "business",
+  "generated": "2026-12-11",
+  "rules": "Every old item that belongs to the business hub. Sources are read-only and are deleted only after migration (owner, round 21). Status: migrated = rewritten into one new post; merged = folded into a new post with other material; pending = not yet rewritten.",
+  "items": [
+    {
+      "old_path": "oriz-site/src/content/library/business/small-business/business-compliance/01-freelance-income-tax-44ada-presumptive-gst.md",
+      "old_url_guess": "/business/small-business/freelance-income-tax-44ada-presumptive-gst/",
+      "new_slug": "presumptive-tax-section-58-freelancers-small-business",
+      "status": "migrated",
+      "note": "Remapped to the Income-tax Act 2025: 44AD/44ADA to s.58, 44AB to s.63, 194J/194C to s.393. GST part merged into gst-for-small-business-india."
+    },
+    {
+      "old_path": "oriz-site/src/content/library/business/small-business/business-compliance/02-gst-registration-side-income-threshold.md",
+      "old_url_guess": "/business/small-business/gst-registration-side-income-threshold/",
+      "new_slug": "gst-for-small-business-india",
+      "status": "merged",
+      "note": "Corrected: Notification 34/2023 enrolment for single-state marketplace sellers; one-year lock-in on voluntary registration removed in 2018; s.74A penalties from FY 2024-25."
+    },
+    {
+      "old_path": "oriz-site/src/content/library/business/side-income/creator-and-service-income/01-youtube-creator-income-tax-gst.md",
+      "old_url_guess": "/business/side-income/youtube-creator-income-tax-gst/",
+      "new_slug": "youtube-creator-income-tax-gst-india",
+      "status": "migrated",
+      "note": "Added W-8BEN US withholding, s.393 (old 194R) and CBDT Circular 12/2022, CCPA and ASCI disclosure rules."
+    },
+    {
+      "old_path": "oriz-site/src/content/library/business/side-income/creator-and-service-income/02-selling-online-marketplace-gst-tcs-compliance.md",
+      "old_url_guess": "/business/side-income/selling-online-marketplace-gst-tcs-compliance/",
+      "new_slug": "sell-on-amazon-flipkart-meesho-gst-tcs",
+      "status": "migrated",
+      "note": "TCS 0.5% from 10 July 2024, 194-O 0.1% from 1 Oct 2024 (now s.393), enrolment route, composition on marketplaces from 1 Oct 2023."
+    },
+    {
+      "old_path": "oriz-site/src/content/guides/business/small-business.md",
+      "old_url_guess": "/business/small-business/",
+      "new_slug": "gst-for-small-business-india",
+      "status": "merged",
+      "note": "Category guide; its key questions and FAQ are covered in the pillar."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/freelance-income-tax-44ada-presumptive-gst.md",
+      "old_url_guess": null,
+      "new_slug": "presumptive-tax-section-58-freelancers-small-business",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/gst-registration-side-income-threshold.md",
+      "old_url_guess": null,
+      "new_slug": "gst-for-small-business-india",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/youtube-creator-income-tax-gst.md",
+      "old_url_guess": null,
+      "new_slug": "youtube-creator-income-tax-gst-india",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/selling-online-marketplace-gst-tcs-compliance.md",
+      "old_url_guess": null,
+      "new_slug": "sell-on-amazon-flipkart-meesho-gst-tcs",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article."
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-24-remote-jobs.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-24-remote-jobs/",
+      "new_slug": "export-of-services-gst-lut-india",
+      "status": "merged",
+      "note": "Only the GST, LUT, FIRC and 44ADA section belongs here. The remote-job platform and billing parts belong to the careers hub."
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-11-active-income-freelance-saas.mdx",
+      "old_url_guess": "/blog/wealth-and-options-automation/part-11-active-income-freelance-saas/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "Planned target: startups/global-saas or setup-compliance/choosing-entity (freelancing and micro-SaaS side income)."
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist.mdx",
+      "old_url_guess": "/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "Planned target: creators/newsletters-communities (blog AdSense readiness). The SEBI and trading checklist part belongs to the invest hub."
+    },
+    {
+      "old_path": "oriz-site/content/blog/ultimate-roadmap/part-03-software-and-business.mdx",
+      "old_url_guess": "/blog/ultimate-roadmap/part-03-software-and-business/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "Only section 2 (entrepreneurship roadmap, business model matrix) belongs here; planned target startups/incorporation-founders. Section 1 belongs to careers or tech."
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-5-opening-store.mdx",
+      "old_url_guess": "/blog/jan-aushadhi-encyclopedia/part-5-opening-store/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "Planned target: loans-schemes (opening a Jan Aushadhi Kendra as a small business). Fees and rules need a fresh check on janaushadhi.gov.in. Other parts of the series belong to the health hub."
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-6-incentives.mdx",
+      "old_url_guess": "/blog/jan-aushadhi-encyclopedia/part-6-incentives/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "Planned target: merge with part 5 into one loans-schemes post on Kendra margins and incentives."
+    }
+  ],
+  "counts": { "migrated": 3, "merged": 7, "pending": 5, "total": 15 }
+}
