@@ -1,0 +1,163 @@
+---
+title: "GST e-invoicing and e-way bills in India: the ₹5 crore rule, IRN, the 30-day limit and moving goods"
+description: "Who must e-invoice under GST, how the IRN and QR code work, which documents and businesses are covered or exempt, the 30-day reporting limit for ₹10 crore businesses, what happens to an invoice without an IRN, and the e-way bill rules for moving goods above ₹50,000."
+slug: e-invoice-e-way-bill-rules-india
+hub: business
+category: invoicing-payments
+subcategory: e-invoice
+tags:
+  - e-invoice
+  - irn
+  - irp
+  - e-way-bill
+  - gst
+  - b2b-invoice
+type: supporting
+tldr: "If your aggregate turnover crossed ₹5 crore in any financial year since 2017-18, you must report every B2B invoice, export invoice, credit note and debit note to an Invoice Registration Portal and print the returned IRN and QR code on it. Businesses with turnover of ₹10 crore or more must report within 30 days of the document date. An invoice that needs an IRN but has none is not a valid tax invoice, so your buyer cannot claim credit. Separately, moving goods worth over ₹50,000 needs an e-way bill generated before the goods move, valid for about one day per 200 km."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://einvoice1.gst.gov.in/Documents/GST_eInvoiceSystemDetailedOverview.pdf
+  - https://einvoice1.gst.gov.in/Others/Faqs
+  - https://www.gstcouncil.gov.in/node/4365
+  - https://einvoice6.gst.gov.in/content/revised-time-limit-for-e-invoice-reporting-for-businesses-with-aato-of-%E2%82%B910-crores-above/
+  - https://docs.ewaybillgst.gov.in/Documents/Advisory_on_Updates_to_EWB-updated.pdf
+  - https://docs.ewaybillgst.gov.in/apidocs/downloads/Additional_Validations_20241217.pdf
+---
+
+<NotAdvice />
+
+This guide is part of [Getting paid in India: invoices, e-invoicing, UPI and late payments](/blog/getting-paid-invoicing-payments-india-guide/).
+
+E-invoicing is GST's real-time check on B2B invoices. Instead of uploading invoices in a return weeks later, a covered business reports each invoice to a government portal as it is issued. The portal validates it, stamps it with a unique reference and passes the data to both returns. Small businesses meet it in two ways: as a supplier once they cross ₹5 crore, and as a buyer whose credit depends on suppliers who must e-invoice.
+
+## In short
+
+- **Threshold:** aggregate turnover above **₹5 crore** in any financial year from 2017-18 onwards (since 1 August 2023).
+- **Covered documents:** B2B invoices, exports, supplies to SEZs, credit notes and debit notes. Not B2C invoices.
+- **Exempt businesses:** SEZ units, insurers, banks and financial institutions, goods transport agencies, passenger transport services and a few others.
+- **30-day limit:** businesses with turnover of **₹10 crore or more** must report within 30 days of the document date (from 1 April 2025).
+- **No IRN, no valid invoice** for a covered supplier.
+- **E-way bills** for goods movement above ₹50,000, separate from e-invoicing.
+
+## How e-invoicing works
+
+```mermaid
+flowchart LR
+    A["Your billing software<br/>creates invoice JSON"] --> B["Invoice Registration Portal (IRP)"]
+    B --> C["Validates GSTIN, HSN,<br/>duplicate number"]
+    C --> D["Returns IRN, signed invoice<br/>and QR code"]
+    D --> E["You print QR on invoice<br/>and send to buyer"]
+    B --> F["Data flows to your GSTR-1<br/>and buyer's GSTR-2B"]
+    B --> G["E-way bill Part A<br/>auto-filled if needed"]
+```
+
+The **IRN** is a 64-character hash built from your GSTIN, the financial year, the document type and the document number. The portal rejects a second invoice with the same number in the same year. Several IRPs are approved by GSTN; you can use any of them, through the free web forms, an offline tool, or your accounting software's integration.
+
+## The timeline of thresholds
+
+| From | Turnover threshold |
+| --- | --- |
+| 1 October 2020 | Above ₹500 crore |
+| 1 January 2021 | Above ₹100 crore |
+| 1 April 2021 | Above ₹50 crore |
+| 1 April 2022 | Above ₹20 crore |
+| 1 October 2022 | Above ₹10 crore |
+| 1 August 2023 | Above ₹5 crore |
+
+The test looks back at every financial year from 2017-18. Once you crossed ₹5 crore in any one year, you stay covered even if turnover later falls. Aggregate turnover is PAN-level, across all your GSTINs.
+
+## What is covered and what is not
+
+| Document | E-invoice? |
+| --- | --- |
+| Tax invoice to a registered buyer (B2B) | Yes |
+| Export invoice (with or without payment of IGST) | Yes |
+| Supply to an SEZ unit or developer | Yes |
+| Credit note and debit note on the above | Yes |
+| Invoice to an unregistered consumer (B2C) | No (very large businesses must show a dynamic QR code on B2C invoices instead [LIKELY: the ₹500 crore rule]) |
+| Bill of supply for exempt goods or services | No |
+| Delivery challan for job work or stock transfer without supply | No |
+| Self-invoice under reverse charge | No |
+| Import bill of entry | No |
+
+## What happens if you skip it
+
+- The invoice is **not a valid tax invoice** under rule 48(5). Your buyer's credit can be denied, so expect buyers to refuse payment until you fix it.
+- Penalties can apply for issuing an invalid invoice.
+- The e-way bill system can block e-way bill generation for a covered supplier who keeps issuing invoices without IRNs.
+
+## The 30-day limit
+
+From 1 April 2025, taxpayers with aggregate turnover of **₹10 crore or more** cannot report an invoice, credit note or debit note to the IRP more than 30 days after its date. The portal rejects late uploads. In practice, this forces covered businesses to report at the time of billing. If your accountant batches IRN generation at month end, change that process.
+
+## Cancelling or correcting an e-invoice
+
+- An IRN can be **cancelled within 24 hours** on the IRP. After that, cancel through a credit note.
+- You **cannot partly amend** an e-invoice on the IRP. Changes go through credit or debit notes or GSTR-1 amendments, which then do not match the IRP record, so get it right first time.
+- If you cancel an IRN, the same invoice number cannot be reused for a new IRN [LIKELY].
+
+## E-way bills: moving goods
+
+An e-way bill is needed when goods worth more than **₹50,000** (in one consignment) move for supply, return or other reasons, with some state-level variations for intra-state movement and a list of exempt goods and modes.
+
+| Item | Rule |
+| --- | --- |
+| Part A | Invoice details, HSN, value, consignee, reason for transport |
+| Part B | Vehicle number or transport document |
+| Who generates | Supplier, recipient or transporter |
+| Validity | About 1 day for every 200 km for normal cargo (less for over-dimensional cargo), counted from Part B generation [LIKELY] |
+| Extension | Possible before or shortly after expiry; not beyond 360 days from generation (from 1 January 2025) |
+| Old documents | Cannot generate an e-way bill for a document dated more than 180 days earlier (from 1 January 2025) |
+| Cancellation | Within 24 hours if goods did not move, and before verification |
+
+If you e-invoice, the IRP can auto-generate Part A of the e-way bill from the invoice data, which removes double entry.
+
+## A worked example
+
+A Ludhiana textile trader with ₹7 crore turnover sells fabric worth ₹2,40,000 plus 5% GST to a garment maker in Delhi. The trader:
+
+1. Creates the invoice in billing software, which sends JSON to the IRP and gets the IRN and QR code in seconds.
+2. Adds the truck number, which creates Part B of the e-way bill from the same data.
+3. Sends the invoice with QR to the buyer. The invoice appears in the buyer's GSTR-2B after the trader's GSTR-1 for the month.
+4. Because the trader's turnover is under ₹10 crore, the 30-day limit does not apply yet, but the trader reports on the day anyway.
+
+The distance is about 310 km, so the e-way bill is valid for two days.
+
+<Chart spec={{ type: "bar", title: "E-invoice threshold over time (₹ crore turnover)", unit: "₹ crore", data: [ { label: "Oct 2020", value: 500 }, { label: "Jan 2021", value: 100 }, { label: "Apr 2021", value: 50 }, { label: "Apr 2022", value: 20 }, { label: "Oct 2022", value: 10 }, { label: "Aug 2023", value: 5 } ] }} />
+
+## Getting ready before you cross ₹5 crore
+
+The duty starts in the financial year after you cross the threshold, so the time to prepare is the year you are close.
+
+1. **Check your history.** Add up aggregate turnover for every year since 2017-18 across all GSTINs under your PAN. One year above ₹5 crore is enough.
+2. **Pick software with IRP integration.** Most accounting and billing tools offer it. The free government web portal works for low volumes.
+3. **Clean your masters.** Customer GSTINs, state codes, HSN or SAC codes and units of measure must be right, or the IRP rejects the invoice.
+4. **Change the order of work.** The invoice number is fixed only once the IRN is generated. Generate it before you send the invoice, not at month end.
+5. **Train whoever raises invoices** on cancellation within 24 hours and on credit notes after that.
+6. **Tell your large customers** your e-invoicing start date. Their accounts teams will start checking for the QR code.
+
+## How India compares
+
+Several EU countries, such as Italy, already require B2B e-invoicing through a government hub, and others are rolling it out under the EU's VAT in the Digital Age package. The UK has consulted on mandatory e-invoicing but does not require it for general B2B yet. The US has no federal e-invoicing mandate. India's threshold of ₹5 crore is low by world standards and brings many small businesses into real-time reporting.
+
+<ToolLink app="documents" tool="invoice" />
+
+## Next steps
+
+- Back to the pillar: [Getting paid in India](/blog/getting-paid-invoicing-payments-india-guide/)
+- GST returns that use the IRP data: [GSTR-1, GSTR-3B, QRMP and IMS](/blog/gst-returns-gstr1-gstr3b-qrmp-ims-guide-india/)
+- What your buyers check before claiming credit: [GST input tax credit rules](/blog/gst-input-tax-credit-rules-india/)
+
+## Sources and checks
+
+- GSTN e-invoice system detailed overview and IRP FAQs.
+- Notification 10/2023-Central Tax for the ₹5 crore threshold.
+- IRP advisory on the 30-day limit for turnover of ₹10 crore and above.
+- E-way bill portal advisories of December 2024 on the 180-day and 360-day limits.
+
+Last checked on 11 December 2026.

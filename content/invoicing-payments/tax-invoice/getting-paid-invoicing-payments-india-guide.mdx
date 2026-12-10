@@ -1,0 +1,372 @@
+---
+title: "Getting paid in India: invoices, e-invoicing, UPI and gateways, foreign clients and late payments"
+description: "The complete guide to the money side of an Indian small business: what a valid GST tax invoice must contain, bills of supply, credit and debit notes, e-invoicing and e-way bills, UPI, cards and payment gateways, getting paid by foreign clients, payment terms, the MSMED Act 45-day rule, MSME Samadhaan, TReDS and how India compares with the UK and US."
+slug: getting-paid-invoicing-payments-india-guide
+hub: business
+category: invoicing-payments
+subcategory: tax-invoice
+tags:
+  - invoicing
+  - tax-invoice
+  - e-invoice
+  - upi
+  - payment-gateway
+  - foreign-payments
+  - late-payments
+  - msmed-act
+  - treds
+type: pillar
+tldr: "Getting paid starts with a correct invoice: a GST tax invoice needs your GSTIN, a unique serial number of up to 16 characters, the buyer's details, HSN or SAC codes, taxable value and tax split, and the place of supply. Businesses whose turnover crossed ₹5 crore in any year since 2017-18 must report B2B invoices to the Invoice Registration Portal and get an IRN. UPI on RuPay and BHIM carries zero merchant fees, while cards and gateways cost about 2% plus GST. Foreign clients pay through banks or RBI-authorised cross-border payment aggregators, with each payment evidenced by a FIRA. Write payment terms into every contract, and if you are a Udyam-registered micro or small enterprise, use your legal right to payment within 45 days, compound interest at three times the RBI bank rate, MSME Samadhaan and TReDS."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://taxinformation.cbic.gov.in/
+  - https://einvoice1.gst.gov.in/Documents/GST_eInvoiceSystemDetailedOverview.pdf
+  - https://www.gstcouncil.gov.in/node/4365
+  - https://einvoice6.gst.gov.in/content/revised-time-limit-for-e-invoice-reporting-for-businesses-with-aato-of-%E2%82%B910-crores-above/
+  - https://docs.ewaybillgst.gov.in/Documents/Advisory_on_Updates_to_EWB-updated.pdf
+  - https://pib.gov.in/PressReleseDetailm.aspx?PRID=2114335
+  - https://www.rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12896
+  - https://www.rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3961
+  - https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome1.aspx
+  - https://pib.gov.in/PressReleasePage.aspx?PRID=2283195&reg=3&lang=1
+  - https://sansad.in/getFile/annex/271/AU242_M3RafH.pdf?source=pqars
+  - https://www.gov.uk/late-commercial-payments-interest-debt-recovery
+---
+
+<NotAdvice />
+
+A sale is not finished until the money is in your account. Many Indian small businesses are profitable on paper and short of cash in real life, because invoices go out late, carry errors that buyers use as a reason to wait, or sit unpaid for 90 days with nobody chasing them.
+
+This guide covers the whole path from "work delivered" to "money cleared": the invoice itself, the government systems that now check invoices in real time, the ways customers can pay, the special case of foreign clients, and what the law lets you do when a buyer pays late. Each part ends with the practical point, and links to a focused post where the topic needs more room.
+
+## In short
+
+- **Invoice the day you deliver.** Every day of delay is a day added to your payment cycle.
+- **Get the GST fields right.** A buyer whose credit depends on your invoice will not pay an invoice that is wrong.
+- **E-invoicing applies above ₹5 crore** turnover in any year since 2017-18. Without an IRN, a B2B invoice from such a business is not a valid invoice.
+- **Choose payment rails by cost and speed.** UPI is free for merchants on BHIM-UPI and RuPay debit; cards and gateways cost about 2% plus GST.
+- **Foreign money** comes through banks or RBI-authorised cross-border payment aggregators. Keep a FIRA for every receipt.
+- **Use the MSMED Act.** If you are a Udyam-registered micro or small enterprise, buyers must pay within the agreed period and never later than 45 days.
+
+## Part 1: The anatomy of a valid tax invoice
+
+Section 31 of the CGST Act and rule 46 of the CGST Rules set out what a tax invoice must show. A registered supplier who charges GST must issue one for every taxable supply.
+
+| Field | Why it matters |
+| --- | --- |
+| Your name, address and GSTIN | Identifies you as the supplier whose return the buyer's credit depends on |
+| Invoice number | Unique for the financial year, up to 16 characters, using letters, numbers, hyphen or slash, in a consecutive series |
+| Invoice date | Fixes the time of supply and the return period |
+| Buyer's name, address and GSTIN (if registered) | Lets the invoice reach the buyer's GSTR-2B |
+| Delivery address and place of supply with state name | Decides CGST and SGST or IGST |
+| HSN code for goods or SAC code for services | 4 digits up to ₹5 crore turnover, 6 digits above, for B2B |
+| Description, quantity and unit | Supports the value and the classification |
+| Taxable value after discounts | The base on which GST is computed |
+| Rate and amount of each tax | CGST, SGST or UTGST, IGST and any cess shown separately |
+| Whether tax is payable on reverse charge | Required for reverse-charge supplies |
+| Signature or digital signature | Physical, digital, or an electronic reference for e-invoices |
+
+### When to issue it
+
+- **Goods:** before or at the time of removal or delivery.
+- **Services:** within 30 days of supplying the service (45 days for banks and insurers).
+- **Continuous supplies:** on or before each due date of payment set in the contract.
+
+### Bills of supply and receipt vouchers
+
+Not every document is a tax invoice. If you are under the [composition scheme](/blog/gst-composition-scheme-india/), or you supply exempt goods or services, you issue a **bill of supply** that shows no tax. If you receive an advance for services, you issue a **receipt voucher** and pay GST on the advance; the final invoice then adjusts it. Advances for goods are not taxed at the time of receipt under the current notification [LIKELY].
+
+### B2C invoices
+
+For sales to unregistered consumers below ₹50,000, a consolidated tax invoice can be issued at the end of the day when the buyer does not ask for an individual one, subject to the rules [LIKELY]. Most shops simply issue a short invoice per sale from their billing software.
+
+<ToolLink app="documents" tool="invoice" />
+
+The practical point: build one invoice template with every field above and use it for every client. Most payment delays caused by "wrong GSTIN" or "missing HSN" vanish once the template is fixed.
+
+## Part 2: Credit notes, debit notes and corrections
+
+Once you report an invoice in GSTR-1, do not edit or delete it. Fix it with a note.
+
+| Situation | Document | Effect |
+| --- | --- | --- |
+| Goods returned, price reduced, deficient service, discount agreed beforehand | **Credit note** (section 34) | Reduces your output tax and the buyer's credit |
+| Price raised after invoicing, extra quantity, tax undercharged | **Debit note** (section 34) | Increases your output tax and the buyer's credit |
+| Wrong GSTIN, wrong value, wrong date | Amend in GSTR-1 (table 9A) or GSTR-1A before GSTR-3B | Corrects the original record |
+
+A credit note for a financial year must be declared by **30 November** of the next year, or the date of the annual return if earlier. After that, you can still issue a commercial credit note to settle the account, but it will not reduce your GST.
+
+Post-sale discounts not agreed in advance do not reduce GST through a credit note. Write volume discounts and rebates into the contract or purchase order before the sale if you want them to reduce tax.
+
+## Part 3: E-invoicing and e-way bills
+
+Full detail, including exemptions and the workflow, is in [GST e-invoicing and e-way bill rules in India](/blog/e-invoice-e-way-bill-rules-india/).
+
+E-invoicing does not mean emailing a PDF. It means reporting each B2B invoice to a government **Invoice Registration Portal (IRP)**, which validates it, assigns a 64-character **Invoice Reference Number (IRN)**, signs it, and returns a **QR code** you print on the invoice. The IRP data then flows into your GSTR-1 and your buyer's GSTR-2B.
+
+| Rule | Current position |
+| --- | --- |
+| Who must e-invoice | Registered persons whose aggregate turnover exceeded **₹5 crore** in any financial year from 2017-18 (Notification 10/2023-Central Tax, from 1 August 2023) |
+| Which documents | B2B invoices, exports, supplies to SEZs, credit notes and debit notes |
+| Who is exempt | SEZ units, insurers, banks and financial institutions, goods transport agencies, passenger transport services and some others |
+| Reporting window | Taxpayers with turnover of **₹10 crore or more** must report within **30 days** of the document date, from 1 April 2025 |
+| Without an IRN | The invoice is not a valid tax invoice, so the buyer cannot claim credit |
+
+The **e-way bill** is a separate document for moving goods worth more than **₹50,000** in a consignment, generated on the e-way bill portal before the goods move. From 1 January 2025, an e-way bill cannot be generated for a document more than 180 days old, and an e-way bill cannot be extended beyond 360 days from generation.
+
+The practical point: if you are near ₹5 crore, switch to billing software with built-in IRP integration before you cross. The obligation starts from the next financial year after crossing, and every B2B invoice without an IRN from that day is a problem for your buyer.
+
+## Part 4: How customers can pay you
+
+### UPI
+
+UPI is the default rail for small payments in India. Under section 10A of the Payment and Settlement Systems Act, the merchant discount rate (MDR) is **zero** for transactions through BHIM-UPI and RuPay debit cards, and the government confirmed this position in March 2025. A business can accept UPI through a bank's merchant QR, a payment app's business account, or a payment gateway.
+
+| Option | Cost to you | Settlement | Good for |
+| --- | --- | --- | --- |
+| Static UPI QR from your bank | Nil MDR on UPI | Instant to account | Shops, small service providers |
+| Dynamic UPI QR on invoice | Nil MDR on UPI; software cost | Instant | Invoices with exact amounts |
+| UPI through a payment gateway | Usually nil for UPI, but check the gateway's plan | T+1 or T+2 typically | Websites and apps |
+| UPI AutoPay mandates | Gateway fees apply | Per debit | Subscriptions and EMIs |
+
+Credit-card-linked RuPay on UPI and some wallet-linked UPI transactions can carry interchange fees for larger merchants. Read your provider's rate card.
+
+### Cards, net banking and payment gateways
+
+Payment gateways charge a fee for cards, net banking and wallets, usually about **2% plus 18% GST** on the fee for domestic cards, more for international and corporate cards and some premium networks [GUESS: typical published plans; rates differ by provider and volume]. They settle to your bank one or two working days later, often holding a rolling reserve for new merchants.
+
+Before you sign:
+
+- Check the **settlement time** and any reserve.
+- Check **chargeback** handling. A customer can dispute a card payment months later.
+- Make sure the gateway is an RBI-authorised payment aggregator or works with one. RBI publishes the list of authorised payment aggregators.
+
+### Bank transfer (NEFT, RTGS, IMPS)
+
+For B2B invoices, a bank transfer is the cheapest and cleanest option. Print your account details on the invoice, ask clients to quote the invoice number in the remark, and reconcile weekly. A virtual account number per client, offered by many banks and gateways, makes reconciliation automatic.
+
+### Cash
+
+Cash is legal but expensive in tax terms. Under the Income-tax Act 2025, the presumptive rate for business is 8% of cash receipts against 6% of digital receipts, and the higher turnover limits for presumptive tax and the audit exemption apply only when cash receipts are 5% or less. Receiving ₹2 lakh or more in cash from one person in a day, or for one transaction, is prohibited and can attract a penalty equal to the amount [LIKELY: the long-standing rule from section 269ST of the 1961 Act, carried into the 2025 Act].
+
+<Chart spec={{ type: "bar", title: "Approximate cost of collecting ₹1,00,000 by method (₹)", unit: "₹", data: [ { label: "UPI on BHIM or RuPay", value: 0 }, { label: "Bank transfer (NEFT)", value: 0 }, { label: "Domestic card via gateway (2% + GST)", value: 2360 }, { label: "International card via gateway (about 3% + GST)", value: 3540 } ] }} />
+
+[GUESS: card rates are typical public rates for illustration; your contract decides the real figure.]
+
+## Part 5: Getting paid by foreign clients
+
+Full detail is in [Receiving foreign client payments in India: FEMA, FIRA, purpose codes and payment rails](/blog/receiving-foreign-payments-india-fema-efira-guide/). The GST side, including the LUT, is in [Export of services from India](/blog/export-of-services-gst-lut-india/).
+
+Four rules matter:
+
+1. **Use an authorised channel.** Money must come through an Indian bank (an authorised dealer) or an RBI-authorised cross-border payment aggregator (PA-CB). RBI caps PA-CB transactions at **₹25 lakh** per transaction.
+2. **Give the right purpose code.** Each inward remittance carries an RBI purpose code, such as P0802 for software consultancy and implementation, or P1006 for business and management consultancy. The code feeds the bank's reporting and your export evidence.
+3. **Collect a FIRA or equivalent advice** for every receipt and keep it with the invoice. It is your proof for zero-rating and refunds.
+4. **Realise the money on time.** RBI's new regulations, which apply from 1 October 2026, set nine months as the norm (12 months for rupee-invoiced exports) [LIKELY]. Extensions go through your bank.
+
+| Channel | Typical cost | Speed | Notes |
+| --- | --- | --- | --- |
+| SWIFT wire to your bank | Sender's bank fee, intermediary fees, bank's FX margin | 1 to 3 days | Cleanest for large B2B invoices |
+| Cross-border payment aggregator or platform | Platform fee and FX margin | 1 to 3 days | Convenient for many small invoices |
+| Freelance marketplace payouts | Marketplace fee plus withdrawal fee | Varies | Platform is your client for some tax purposes; read terms |
+
+Compare the total landed amount, not the headline fee. A 1% fee with a 2% FX margin costs more than a flat wire fee on a large invoice.
+
+## Part 6: Payment terms that get respected
+
+Most late payments start with vague terms. A short, clear clause solves much of it:
+
+- **Due date in days from the invoice date**, for example "payment within 15 days of invoice".
+- **Milestones and advances** for project work: 30% to 50% upfront is normal for small agencies and freelancers.
+- **Late payment interest** written into the contract. For micro and small suppliers, the MSMED Act gives a statutory rate that applies whatever the contract says, but writing it in sets expectations.
+- **Who bears bank charges** and FX costs for foreign clients.
+- **Suspension right**: you can pause work if an invoice is overdue by a set number of days.
+- **GST and TDS treatment** spelled out, so the client does not short-pay "because of tax".
+
+### TDS is not a short payment
+
+Indian clients deduct TDS on many payments (for example 10% on professional fees above ₹50,000 a year, or 1% or 2% on contracts). The deducted amount is credited to your PAN and appears in your Annual Information Statement. Check it each quarter. If a client deducted TDS but did not deposit it or file its statement, the credit will not show, and you need to chase the client for it. See [TDS for small businesses](/blog/tds-for-small-business-section-393-india/).
+
+## Part 7: When buyers pay late: the MSMED Act, Samadhaan and TReDS
+
+Full detail is in [Late payments to MSMEs: the 45-day rule, MSME Samadhaan and TReDS](/blog/msme-late-payments-samadhaan-treds-india/).
+
+The Micro, Small and Medium Enterprises Development Act 2006 gives **micro and small** suppliers registered on Udyam three strong tools:
+
+| Tool | What the law says |
+| --- | --- |
+| Payment deadline (section 15) | The buyer must pay by the agreed date, which cannot be more than **45 days** from acceptance of the goods or services; without an agreement, 15 days |
+| Interest (section 16) | Compound interest with monthly rests at **three times the bank rate** notified by RBI, on any late amount |
+| Tax disallowance for the buyer | Under section 37(2)(g) of the Income-tax Act 2025 (formerly section 43B(h)), a buyer can deduct an amount owed to a micro or small enterprise only in the year it actually pays, if it pays beyond the MSMED Act deadline |
+| Dispute resolution (section 18) | The supplier can refer the dispute to the state's Micro and Small Enterprises Facilitation Council (MSEFC), through the MSME Samadhaan portal; the Council is meant to decide within 90 days |
+| Appeal deposit (section 19) | A buyer who challenges an MSEFC award in court must first deposit **75%** of the award |
+
+Companies that owe micro and small suppliers beyond 45 days also report this to the MCA in the half-yearly MSME-1 form.
+
+**TReDS** (Trade Receivables Discounting System) lets an MSME sell an accepted invoice to financiers on an RBI-authorised platform and get paid early, at a discount, without recourse to the MSME. The operating platforms include RXIL, M1xchange, Invoicemart, C2treds and DTX. Companies with turnover above ₹250 crore and central public sector enterprises must join TReDS, and the government has mandated TReDS for settlement of MSME invoices by central PSEs.
+
+```mermaid
+flowchart TD
+    A["Invoice raised and accepted"] --> B{"Paid within agreed terms<br/>and no later than 45 days?"}
+    B -->|Yes| Z["Done"]
+    B -->|No| C["Reminder with MSMED Act interest clause"]
+    C --> D{"Paid?"}
+    D -->|Yes| Z
+    D -->|No| E["Option: discount future invoices on TReDS"]
+    D -->|No| F["File on MSME Samadhaan"]
+    F --> G["MSEFC conciliation, then arbitration"]
+    G --> H["Award with section 16 interest"]
+```
+
+The practical point: register on Udyam if you qualify (it is free), print your Udyam number on invoices, and quote the 45-day rule in your terms. Many buyers pay faster once they see it, because the tax disallowance hurts them.
+
+## Part 8: The collections routine
+
+A simple weekly routine beats a quarterly panic.
+
+1. **Monday:** send all invoices for work delivered last week.
+2. **Day 7 after due:** polite reminder with the invoice attached and the payment link.
+3. **Day 15 after due:** call the person who approves payments, not only accounts.
+4. **Day 30 after due:** formal reminder citing the contract and, if you are a micro or small enterprise, section 16 interest.
+5. **Day 45 after due:** pause further work if the contract allows; consider Samadhaan.
+
+Track three numbers each month:
+
+| Metric | How to compute | Healthy for a small services firm |
+| --- | --- | --- |
+| Days sales outstanding (DSO) | Receivables ÷ monthly revenue × 30 | Under 45 days [GUESS] |
+| Share of receivables over 60 days | Overdue above 60 days ÷ total receivables | Under 10% [GUESS] |
+| Top client share of receivables | Largest client's dues ÷ total | Watch above 40% [GUESS] |
+
+## Part 9: Invoice numbering, series and records
+
+Rule 46 asks for a consecutive serial number, unique for the financial year. Small businesses get this wrong in three ways: restarting numbers when they change software, using the same series for two GSTINs, and skipping numbers when an invoice is cancelled.
+
+A simple scheme that survives audits:
+
+| Series | Example | Used for |
+| --- | --- | --- |
+| Tax invoices | `INV/2026-27/0001` | Every taxable B2B and B2C sale |
+| Export invoices | `EXP/2026-27/0001` | Zero-rated exports under LUT |
+| Credit notes | `CN/2026-27/0001` | Returns, price cuts, deficiency |
+| Debit notes | `DN/2026-27/0001` | Price increases, short-billed tax |
+| Receipt vouchers | `RV/2026-27/0001` | Advances for services |
+| Bills of supply | `BOS/2026-27/0001` | Exempt supplies or composition sales |
+
+Keep each series under 16 characters. Start each series again from 0001 on 1 April. If you cancel an invoice, keep the number, mark it cancelled, and report it in the documents-issued table of GSTR-1. Never reuse it.
+
+For each financial year, keep the invoices, purchase bills, credit and debit notes, e-way bills and bank statements for at least 72 months from the due date of the annual return (section 36 of the CGST Act). Electronic records are fine if they are backed up and can be produced when asked.
+
+## Part 10: GST on the fees you pay to get paid
+
+Payment gateways, marketplaces, banks and payment platforms charge fees, and those fees carry 18% GST. That GST is input tax credit for a registered business, but only if the provider's invoice carries your GSTIN.
+
+- Add your GSTIN and legal name to the billing profile of every gateway, platform and marketplace.
+- Download their monthly GST invoices. Many providers issue one consolidated tax invoice per month.
+- Check that the fees appear in your GSTR-2B. Foreign providers without an Indian GSTIN create a [reverse charge](/blog/gst-reverse-charge-rcm-india/) liability instead.
+- Book the gross receipt as your sale and the fee as an expense. Do not book only the net settlement, or your GST and income figures will both be wrong.
+
+### A worked settlement
+
+A D2C brand sells ₹1,18,000 of goods (₹1,00,000 plus ₹18,000 GST) through its own website in a month. The gateway charges 2% on the gross amount.
+
+| Line | Amount |
+| --- | --- |
+| Customer payments collected | ₹1,18,000 |
+| Gateway fee at 2% | ₹2,360 |
+| GST on gateway fee at 18% | ₹425 |
+| Net settled to bank | ₹1,15,215 |
+| Output GST you owe on sales | ₹18,000 |
+| Input credit on the gateway fee | ₹425 |
+
+The brand reports ₹1,00,000 of taxable sales in GSTR-1, not ₹1,15,215. The difference between what the bank shows and what the law counts as sales is the most common reason small D2C sellers under-report.
+
+## Part 11: Refunds, chargebacks and failed payments
+
+Customers change their minds. How you handle money going back out matters for both tax and cash.
+
+- **Refund before delivery:** cancel the order; no invoice is needed if one was not issued. If an invoice was issued, issue a credit note.
+- **Refund after delivery with return of goods:** credit note referencing the original invoice, within the 30 November deadline if you want to reduce GST.
+- **Chargeback on a card payment:** the card network takes the money back first and asks questions later. Respond to the gateway's dispute request with delivery proof, invoice, customer communication and the refund policy the customer accepted. Win rates rise sharply when proof is ready within the gateway's deadline [GUESS: based on common gateway guidance].
+- **Failed UPI or card payments where money left the customer:** these are usually auto-reversed by the bank under RBI's turnaround time rules for failed transactions. Tell the customer to wait for the reversal rather than paying twice.
+- **Cash on delivery returns:** for marketplace and D2C sellers, returned COD orders cost shipping both ways. Many sellers offer prepaid discounts to push customers to UPI.
+
+Publish a written refund policy on your site and link it at checkout. Gateways and marketplaces require one, and it is your best evidence in a dispute.
+
+## Part 12: Subscriptions and recurring billing
+
+Retainers, SaaS plans and memberships are easier to collect when the customer authorises automatic payment.
+
+| Method | How it works | Limits and notes |
+| --- | --- | --- |
+| UPI AutoPay mandate | Customer approves a recurring mandate in their UPI app | Larger debits above the notified limit need the customer's approval each time [LIKELY] |
+| Card e-mandate | Customer registers the card for recurring charges | Pre-debit notification is sent to the customer before each charge, under RBI's e-mandate rules |
+| NACH or e-NACH | Bank-account debit mandate | Suits larger B2B amounts and loan EMIs |
+| Invoice and bank transfer | You invoice each cycle; the client pays | Highest effort, but no mandate set-up |
+
+Issue a tax invoice for each billing cycle, even when the payment is automatic. For annual plans paid upfront, GST is due when the invoice is issued or payment is received, whichever comes first, so you pay GST on the whole year at the start.
+
+## Part 13: Common mistakes that delay payment
+
+1. **Invoicing the wrong entity.** Large clients often buy through a specific subsidiary or GSTIN. Confirm the legal name, GSTIN and billing address before the first invoice.
+2. **Missing the purchase order number.** Many corporate accounts teams reject invoices without a PO reference. Ask for it at the start.
+3. **Charging IGST when CGST and SGST were due, or the reverse.** The buyer cannot use the wrong credit and will ask you to reissue the invoice.
+4. **Not filing GSTR-1 on time.** Your buyer sees nothing in GSTR-2B and holds back the GST portion of your payment.
+5. **Sending invoices to a person, not the accounts mailbox.** People go on leave; shared mailboxes do not.
+6. **No written payment terms.** Without them, the buyer's standard 90-day cycle applies by default in practice, even if the law gives you 45 days.
+7. **Accepting payment into a personal account.** It blurs the income record, makes reconciliation hard and weakens your evidence if a dispute arises.
+
+## Part 14: Frequently asked questions
+
+**Is a PDF invoice sent by email valid?**
+Yes, for businesses below the e-invoicing threshold. A digitally signed or electronically issued PDF with all rule 46 fields is a valid tax invoice. Above ₹5 crore, B2B invoices also need an IRN from the IRP.
+
+**Can I invoice in US dollars?**
+Yes, for exports. Show the foreign currency value and the rupee equivalent at the exchange rate you use for GST, and keep the method consistent. Domestic invoices should be in rupees.
+
+**Do I need GST registration to accept UPI payments?**
+No. Anyone can accept UPI with a bank account. Registration depends on your turnover and type of supply, not on how you are paid. But UPI merchant receipts are visible to your bank and tax data, so keep records.
+
+**What if a client deducts TDS but does not give me a certificate?**
+Check your Annual Information Statement. If the credit is there, you can claim it even without the certificate. If not, ask the client to file or correct its TDS statement.
+
+**Can I charge a late fee on invoices?**
+You can agree a late payment charge in the contract. For micro and small suppliers, the MSMED Act interest applies anyway. A late fee is a supply in its own right for GST purposes in many cases, so GST may apply to it [LIKELY].
+
+## Part 15: India compared with the UK and the US
+
+| | India | United Kingdom | United States |
+| --- | --- | --- | --- |
+| Invoice content | Prescribed by GST law; e-invoice above ₹5 crore | VAT invoice rules for VAT-registered businesses | No federal rule; sales tax shown where due |
+| Real-time reporting | IRP for B2B above ₹5 crore | Not yet for general B2B (proposed) | None |
+| Instant low-cost payments | UPI, zero MDR on BHIM-UPI and RuPay | Faster Payments between banks | ACH, RTP and FedNow |
+| Statutory late payment interest | MSMED Act: three times bank rate, compound monthly, for micro and small suppliers | Late Payment of Commercial Debts (Interest) Act: 8% above the Bank of England base rate plus fixed compensation | No general federal rule; contract and state law |
+| Early payment for small suppliers | TReDS, mandatory for large buyers | Supply chain finance, voluntary | Supply chain finance, voluntary |
+
+India's late payment law is unusually strong on paper. The weak link is enforcement speed, which is why TReDS and invoice discipline matter as much as the law.
+
+## Supporting guides in this cluster
+
+- [GST e-invoicing and e-way bill rules in India](/blog/e-invoice-e-way-bill-rules-india/)
+- [Receiving foreign client payments in India: FEMA, FIRA, purpose codes and payment rails](/blog/receiving-foreign-payments-india-fema-efira-guide/)
+- [Late payments to MSMEs: the 45-day rule, MSME Samadhaan and TReDS](/blog/msme-late-payments-samadhaan-treds-india/)
+- [Export of services from India: GST zero-rating and the LUT](/blog/export-of-services-gst-lut-india/)
+- [GST for small businesses and sellers in India](/blog/gst-for-small-business-india/)
+- [Udyam registration and MSME benefits](/blog/udyam-registration-msme-benefits-india/)
+
+## Sources and checks
+
+- CGST Act sections 31 and 34 and rule 46 on CBIC's tax information portal.
+- GSTN e-invoice system overview, Notification 10/2023-Central Tax, and the IRP advisory on the 30-day limit.
+- E-way bill portal advisory on the 180-day and 360-day limits from 1 January 2025.
+- PIB release of March 2025 on zero MDR for BHIM-UPI and RuPay debit.
+- RBI master direction on payment aggregators (PA-CB cap) and RBI FAQ on the 2026 export regulations.
+- MSME Samadhaan portal, PIB release on TReDS for CPSEs, and the Rajya Sabha reply of 21 July 2026 on section 37(2)(g).
+- gov.uk guidance on late commercial payments for the UK comparison.
+
+Last checked on 11 December 2026. Gateway prices change often and differ by contract. Check the current GST and RBI pages before you change your invoicing.
