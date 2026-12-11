@@ -83,18 +83,6 @@ html {
   vertical-align: top;
 }
 
-/* Collapsible desktop sidebar: hover-to-expand when collapsed. */
-.oriz-sidebar-collapsed [data-slot="site-sidebar"] {
-  width: 3rem;
-  overflow: hidden;
-  transition: width 180ms ease;
-}
-
-.oriz-sidebar-collapsed [data-slot="site-sidebar"]:hover,
-.oriz-sidebar-collapsed [data-slot="site-sidebar"]:focus-within {
-  width: 16rem;
-}
-
 @media print {
   .no-print,
   .oriz-shell > div > a[href="#main-content"],

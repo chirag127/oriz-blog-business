@@ -59,7 +59,7 @@ export function BlogShell({ nav, footer, children }: BlogShellProps) {
           bundlePath: PAGEFIND_PATH,
           loadPagefind,
           onNavigate: navigate,
-          label: 'Search business guides',
+          label: 'Search guides',
           placeholder: 'Search GST, MSME, startups...',
         }}
       >
