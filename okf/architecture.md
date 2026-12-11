@@ -20,9 +20,9 @@ generated:
 
 ## Page parts
 
-- Kit shell from `@chirag127/layout` 0.2.0 (vendored tarball): non-sticky header with oriz.in sections and the settings gear (`https://oriz.in/settings/`), left sidebar with this hub's categories and subcategories, footer, Ctrl+K Pagefind search.
+- Kit shell from `@chirag127/layout` 0.2.1 (vendored tarball): non-sticky header with oriz.in sections and the settings gear (`https://oriz.in/settings/`), left sidebar with this hub's categories and subcategories, footer, Ctrl+K Pagefind search.
 - The sidebar is the kit's collapsible one: a 56 px rail that peeks a 256 px overlay on hover or focus without moving the main column. No local CSS for it. Delete `.next` before a build after a kit upgrade, or stale CSS can stay.
-- The search label is short ("Search guides") because longer labels wrap inside the kit's 224 px search button.
+- The search label ("Search guides") stays on one line with ellipsis truncation from layout 0.2.1.
 - No AI features run on this site. The TL;DR comes from frontmatter, written at authoring time.
 - Post page: breadcrumbs, TL;DR from frontmatter, in-content TOC (below 1280px), right "On this page" TOC (Fumadocs headless `AnchorProvider`, from 1280px), MDX body, sources, related posts (tag and taxonomy score, no AI), ad slot.
 - JSON-LD from `@chirag127/seo`: Article, BreadcrumbList and FAQPage (only from the visible FAQ section).
