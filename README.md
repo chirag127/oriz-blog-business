@@ -7,7 +7,7 @@ It covers GST, MSME setup and compliance, loans and schemes, selling online, sta
 
 - Repository: `chirag127/oriz-blog-business`.
 - It is a submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-business/`.
-- `oriz-guides` is the `guides/` submodule of the top umbrella `chirag127/oriz`.
+- `oriz-guides` is the `guides/` submodule of the top umbrella `chirag127/oriz-root`.
 
 ## Commands
 

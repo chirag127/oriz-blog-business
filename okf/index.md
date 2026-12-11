@@ -17,7 +17,7 @@ Posts keep flat URLs at `/blog/<slug>/`.
 
 - GitHub: `chirag127/oriz-blog-business`, its own repository with its own build and deploy.
 - It is a Git submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-business/`.
-  The umbrella is itself the `guides/` submodule of the top umbrella `chirag127/oriz` (home site).
+  The umbrella is itself the `guides/` submodule of the top umbrella `chirag127/oriz-root` (home site).
 - The other 15 hubs sit next to it in `oriz-guides/hubs/oriz-blog-<slug>/`. Shared blog items
   (`/blog/` index, `/blog/rss.xml`, redirect list builder, cross-hub checks, taxonomy, new-hub template)
   live in the umbrella, not here.

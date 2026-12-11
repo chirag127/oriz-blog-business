@@ -5,7 +5,7 @@ Business hub of the Oriz blog (`https://oriz.in/blog/business/`). Read `okf/inde
 ## Location
 
 - Lives at `oriz-guides/hubs/oriz-blog-business/`, a submodule of `chirag127/oriz-guides`,
-  which is the `guides/` submodule of `chirag127/oriz`.
+  which is the `guides/` submodule of `chirag127/oriz-root`.
 - Never read or write paths outside this folder. Kit packages come from `vendor/*.tgz`.
 - Shared blog items (taxonomy, cross-hub checks, `/blog/` index, RSS, new-hub template) live in `oriz-guides`.
 
