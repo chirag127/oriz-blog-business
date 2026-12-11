@@ -1,7 +1,7 @@
 // Posts link to each other as /blog/<slug>/ (the flat URL used across all hubs). This hub lives under
 // /blog/business/, so each link is mapped at build time to the hub that owns the slug.
 
-/** Slugs in other hubs that business posts link to. Found by scanning the sibling oriz-blog-* repos. */
+/** Slugs in other hubs that business posts link to. Found by scanning the other hubs in oriz-guides/hubs/. */
 export const CROSS_HUB_SLUGS: Readonly<Record<string, string>> = {
   'ais-form-168-26as-reconciliation': 'tax',
   'income-tax-india-2026-27-guide': 'tax',
